@@ -178,6 +178,7 @@
       '<span class="cat-bar ' + catClass(ev.category) + '"></span>' +
       '<span class="ec-body"><h3>' + esc(ev.title) + "</h3>" +
       '<div class="ec-meta">' + esc(meta.join(" · ")) + "</div>" +
+      (ev.volunteer ? '<div class="vol-flag">&#129309; Volunteers needed</div>' : "") +
       '<p class="ec-desc">' + esc(ev.description || "") + "</p></span>" +
       '<span class="badge ' + catClass(ev.category) + '">' + esc(ev.category) + "</span></button>";
   }
@@ -286,6 +287,9 @@
       (ev.venue ? '<div class="m-row"><span class="m-ico">&#128205;</span><span>' + esc(ev.venue) + (ev.town ? ", " + esc(ev.town) : "") +
         ' &middot; <a href="https://www.google.com/maps/search/?api=1&query=' + mapQ + '" target="_blank" rel="noopener">Map</a></span></div>' : "") +
       '<p class="m-desc">' + esc(ev.description || "") + "</p>" +
+      (ev.volunteer ? '<div class="m-volunteer"><strong>&#129309; Volunteers needed</strong><p>' + esc(ev.volunteer) + "</p>" +
+        (ev.volunteerLink ? '<a class="button accent" href="' + esc(ev.volunteerLink) + '" target="_blank" rel="noopener">Sign up to volunteer</a>' : "") +
+        "</div>" : "") +
       '<div class="m-actions">' +
       '<a class="button" href="' + gcalUrl(ev, toISO(o.date)) + '" target="_blank" rel="noopener">Add to Google Calendar</a>' +
       (ev.link ? '<a class="button accent" href="' + esc(ev.link) + '" target="_blank" rel="noopener">Event website</a>' : "") +

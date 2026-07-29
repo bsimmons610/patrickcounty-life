@@ -27,6 +27,8 @@ Contact links use `events@patrickcounty.life` (in `index.html` and `advertise.ht
 
 Weekly repeating events (farmers market, etc.) use the `recurs` field — check "Repeats weekly" in the helper. Past events are hidden automatically; you never need to delete anything.
 
+**Volunteer opportunities:** add a `volunteer` field (short text: what helpers do and what they get) and optionally `volunteerLink` (signup URL) to any event. The event card shows a "Volunteers needed" flag and the pop-up gets a highlighted callout with a signup button. Only add it when the organizer has actually asked for volunteers.
+
 ## Going live (free hosting)
 
 **Recommended: Cloudflare Pages** (free tier is more than enough, and Cloudflare can also manage the domain's DNS):

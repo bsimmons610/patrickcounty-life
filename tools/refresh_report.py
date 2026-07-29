@@ -67,6 +67,11 @@ ALIASES = {
     'coming home evening storytelling appalachian superstitions': 'coming-home-storytelling',
     'object permanence': 'object-permanence',
     'sunset market presents summer meadow summer celebration': 'summer-in-the-meadow-2026-08-15',
+    'college older adults launch': 'coa-launch-2026-08-31',
+    'patrick county nonprofit summit': 'nonprofit-summit-2026-11-07',
+    'holiday arts crafts show': 'holiday-arts-crafts-2026-11-14',
+    'victorian christmas open house': 'victorian-christmas-2026-12-13',
+    'reynolds homestead advisory board meeting': None,
 }
 
 

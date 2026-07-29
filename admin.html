@@ -71,6 +71,10 @@
     <textarea id="f-desc" placeholder="One or two sentences about the event."></textarea>
     <label>Website link (optional)</label>
     <input id="f-link" type="url" placeholder="https://">
+    <label>Volunteer info (optional)</label>
+    <textarea id="f-volunteer" style="min-height:60px" placeholder="e.g. Volunteers get free admission — contact Jane at 276-694-0000 to help."></textarea>
+    <label>Volunteer signup link (optional)</label>
+    <input id="f-vollink" type="url" placeholder="https://">
     <div class="check-row"><input type="checkbox" id="f-featured"><label for="f-featured" style="margin:0">Featured (pinned on homepage)</label></div>
   </form>
 
@@ -112,6 +116,8 @@
     if ($("f-town").value.trim()) ev.town = $("f-town").value.trim();
     if ($("f-desc").value.trim()) ev.description = $("f-desc").value.trim();
     if ($("f-link").value.trim()) ev.link = $("f-link").value.trim();
+    if ($("f-volunteer").value.trim()) ev.volunteer = $("f-volunteer").value.trim();
+    if ($("f-vollink").value.trim()) ev.volunteerLink = $("f-vollink").value.trim();
     if ($("f-featured").checked) ev.featured = true;
 
     $("output").value = JSON.stringify(ev, null, 2);

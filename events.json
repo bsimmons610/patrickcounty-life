@@ -5,10 +5,10 @@
       "id": "kibler-valley-river-run-2026",
       "title": "CANCELED: Kibler Valley River Run",
       "category": "Outdoors",
-      "date": "2026-07-11",
+      "date": "2026-07-25",
       "venue": "Kibler Valley",
-      "town": "Ararat",
-      "description": "The 43rd annual river run has been canceled for 2026. Drought conditions left the Pinnacles Hydro Plant unable to provide the water release the Dan River run depends on, per the Red Bank Ruritan Club. Organizers hope to bring it back in 2027."
+      "town": "Claudville",
+      "description": "The 43rd annual river run - which would have been held Saturday, July 25 - is canceled for 2026. Drought left the Pinnacles Hydro Plant unable to provide the water release the Dan River run depends on, per the Red Bank Ruritan Club. Organizers hope to bring it back in 2027."
     },
     {
       "id": "stuart-farmers-market",
@@ -107,13 +107,13 @@
     },
     {
       "id": "rural-everywhere-2026-07-27",
-      "title": "Rural Everywhere: Chamber & Rotary Joint Meeting",
+      "title": "Strengthening Community Connections: Chamber & Rotary Joint Meeting",
       "category": "Community",
       "date": "2026-07-27",
       "time": "18:00",
-      "venue": "Location TBA",
+      "venue": "Hooker Building, Rotary Field",
       "town": "Stuart",
-      "description": "The Patrick County Chamber of Commerce and Rotary Club of Stuart host a joint community event on connecting communities. Open to the public.",
+      "description": "Connect. Collaborate. Serve. The Patrick County Chamber of Commerce and Rotary Club of Stuart host a joint community program on strengthening local connections. Open to the public.",
       "link": "https://www.facebook.com/events/1037798365573135/"
     },
     {
@@ -181,6 +181,8 @@
       "town": "Stuart",
       "description": "Four days of music and camping at Spirithaven Farm, headlined by Shinyribs with Chalk Dinosaur, Jon Stickley Trio, Big Daddy Love, Tae & The Neighborly, and two dozen more acts. Family-friendly, rain or shine, hosted by One Family Productions. Gates open 1 PM Thursday; 9 AM Friday through Sunday.",
       "link": "https://frontporchfest.com",
+      "volunteer": "Work three 4-hour shifts and get a free 4-day pass, a volunteer t-shirt, and the after-party invite. Ages 16+, $75 refundable deposit. Roles range from front gate and parking to the kids' area and hospitality.",
+      "volunteerLink": "https://frontporchfest.com/volunteer",
       "featured": true
     },
     {
@@ -550,7 +552,7 @@
         "from": "2026-07-08",
         "until": "2026-12-31"
       },
-      "time": "19:00",
+      "time": "18:00",
       "venue": "American Legion Post 105, 553 American Legion Rd",
       "town": "Stuart",
       "description": "Monthly meeting of American Legion Post 105."
@@ -1188,15 +1190,21 @@
       "description": "Free back-to-school event for students of all grade levels at Rotary Field - supplies, resources, and family fun."
     },
     {
-      "id": "disaster-relief-food-2026-08-06",
+      "id": "disaster-relief-food-monthly",
       "title": "Disaster Relief Food Distribution",
       "category": "Community",
-      "date": "2026-08-06",
       "time": "14:00",
       "endTime": "16:00",
       "venue": "Rotary Field",
       "town": "Stuart",
-      "description": "Monthly food assistance distribution at Rotary Field."
+      "description": "Monthly food assistance distribution at Rotary Field, first Thursday of the month.",
+      "recurs": {
+        "freq": "monthly",
+        "week": 1,
+        "day": "Thursday",
+        "from": "2026-08-06",
+        "until": "2026-12-31"
+      }
     },
     {
       "id": "first-friday-jam-2026-08-07",
@@ -1206,7 +1214,7 @@
       "time": "18:00",
       "venue": "Stuart Farmers' Market, 320 Chestnut Ave",
       "town": "Stuart",
-      "description": "First Friday concert at the farmers market pavilion with Striking Copper. $5 adults.",
+      "description": "The season's final First Friday concert at the farmers market pavilion, with folk-rock from Striking Copper. $5 adults.",
       "link": "https://www.facebook.com/StuartFarmersMarketVA/"
     },
     {
@@ -1351,6 +1359,200 @@
       "venue": "Ararat Ruritan Club",
       "town": "Ararat",
       "description": "Weekly Rook card games at the Ararat Ruritan Club - come play or learn."
+    },
+    {
+      "id": "vbs-ross-harbour-2026-07-25",
+      "title": "Vacation Bible School at Ross Harbour",
+      "category": "Family",
+      "date": "2026-07-25",
+      "time": "08:30",
+      "endTime": "12:00",
+      "venue": "Ross Harbour Methodist Church, 6260 Elamsville Rd",
+      "town": "Stuart",
+      "description": "One-day Vacation Bible School for ages 3 through 5th grade, with breakfast. Registration at the door."
+    },
+    {
+      "id": "library-walking-club",
+      "title": "Library Walking Club on the Rail Trail",
+      "category": "Outdoors",
+      "recurs": {
+        "dates": [
+          "2026-07-28",
+          "2026-07-29"
+        ]
+      },
+      "time": "09:00",
+      "venue": "Mayo River Rail Trail",
+      "town": "Stuart",
+      "description": "Morning group walks on the Mayo River Rail Trail with the Patrick County Library's summer walking club."
+    },
+    {
+      "id": "mobile-food-pantry",
+      "title": "Mobile Food Pantry",
+      "category": "Community",
+      "recurs": {
+        "freq": "monthly",
+        "week": 4,
+        "day": "Saturday",
+        "from": "2026-07-25",
+        "until": "2026-12-26"
+      },
+      "time": "10:00",
+      "endTime": "11:00",
+      "venue": "Smith Brothers Trucking",
+      "town": "Ararat",
+      "description": "Monthly mobile food pantry distribution, fourth Saturday of the month."
+    },
+    {
+      "id": "vbs-stuart-baptist-2026-08-04",
+      "title": "Vacation Bible School at Stuart Baptist",
+      "category": "Family",
+      "date": "2026-08-04",
+      "endDate": "2026-08-07",
+      "time": "18:00",
+      "endTime": "20:00",
+      "venue": "Stuart Baptist Church",
+      "town": "Stuart",
+      "description": "Evening Vacation Bible School at Stuart Baptist Church, Tuesday through Friday."
+    },
+    {
+      "id": "fairystone-vfd-golf-2026-08-01",
+      "title": "Fairystone VFD Golf Tournament",
+      "category": "Community",
+      "date": "2026-08-01",
+      "time": "08:30",
+      "venue": "Gordon Trent Golf Course",
+      "town": "Stuart",
+      "description": "Fairystone Volunteer Fire Department fundraiser tournament with a $25,000 hole-in-one prize. $65 per person or $260 per team; registration 8:30 AM; rain date August 8."
+    },
+    {
+      "id": "milepost-music-2026-08-02",
+      "title": "Milepost Music: Jason Phillips & Friends",
+      "category": "Live Music",
+      "date": "2026-08-02",
+      "time": "14:00",
+      "endTime": "16:00",
+      "venue": "Mabry Mill, Milepost 176",
+      "town": "Meadows of Dan",
+      "description": "Old-time fiddle with guitar, banjo, and bass at Mabry Mill on the Blue Ridge Parkway."
+    },
+    {
+      "id": "ribbon-cutting-food-ministry-2026-08-03",
+      "title": "Ribbon Cutting: Disaster Relief Food Ministry",
+      "category": "Community",
+      "date": "2026-08-03",
+      "time": "12:00",
+      "endTime": "14:00",
+      "venue": "Rotary Field",
+      "town": "Stuart",
+      "description": "Celebrate the opening of the Disaster Relief Food Ministry's new facility at Rotary Field. Ceremony at 12:30."
+    },
+    {
+      "id": "school-board-work-2026-08-04",
+      "title": "School Board Work Session",
+      "category": "Community",
+      "date": "2026-08-04",
+      "time": "16:00",
+      "venue": "School Board Conference Room",
+      "town": "Stuart",
+      "description": "Work session of the Patrick County School Board. Open to the public."
+    },
+    {
+      "id": "food-truck-woolwine-2026-08-07",
+      "title": "Community Food Truck in Woolwine",
+      "category": "Community",
+      "date": "2026-08-07",
+      "time": "15:00",
+      "endTime": "16:00",
+      "venue": "Woolwine SRRS",
+      "town": "Woolwine",
+      "description": "Community food truck stop in Woolwine."
+    },
+    {
+      "id": "food-bank-2026-08-12",
+      "title": "Patrick County Food Bank Distribution",
+      "category": "Community",
+      "date": "2026-08-12",
+      "venue": "Multiple locations",
+      "town": "Countywide",
+      "description": "Food bank distribution day: Stuart 8:30-11 a.m. and 5-6:30 p.m.; Fellowship Church, Ararat 8-10 a.m. and 5:30 p.m.; Meadows of Dan community building 5:30 p.m."
+    },
+    {
+      "id": "school-board-2026-08-13",
+      "title": "Patrick County School Board Meeting",
+      "category": "Community",
+      "date": "2026-08-13",
+      "time": "17:30",
+      "venue": "School Board Office",
+      "town": "Stuart",
+      "description": "Regular meeting of the Patrick County School Board. Open to the public."
+    },
+    {
+      "id": "senior-citizens-2026-08-13",
+      "title": "Senior Citizens Group Gathering",
+      "category": "Community",
+      "date": "2026-08-13",
+      "time": "11:00",
+      "venue": "Hooker Building, Rotary Field",
+      "town": "Stuart",
+      "description": "Patrick County seniors gather with entertainment by Charles Bowman; members bring salads and desserts. Note: no September meeting due to the Agricultural Fair."
+    },
+    {
+      "id": "food-truck-fairystone-2026-08-21",
+      "title": "Community Food Truck at Fairystone VFD",
+      "category": "Community",
+      "date": "2026-08-21",
+      "time": "15:00",
+      "endTime": "16:00",
+      "venue": "Fairystone Volunteer Fire Department",
+      "town": "Stuart",
+      "description": "Community food truck stop at the Fairystone Volunteer Fire Department."
+    },
+    {
+      "id": "coa-launch-2026-08-31",
+      "title": "College for Older Adults Fall Launch",
+      "category": "Community",
+      "date": "2026-08-31",
+      "time": "10:00",
+      "endTime": "11:00",
+      "venue": "Reynolds Homestead",
+      "town": "Critz",
+      "description": "Fall launch event for the College for Older Adults at Reynolds Homestead - preview classes and register for the session.",
+      "link": "https://reynoldshomestead.vt.edu/calendar.html"
+    },
+    {
+      "id": "nonprofit-summit-2026-11-07",
+      "title": "Patrick County Nonprofit Summit",
+      "category": "Community",
+      "date": "2026-11-07",
+      "time": "09:00",
+      "endTime": "16:00",
+      "venue": "Reynolds Homestead",
+      "town": "Critz",
+      "description": "A day of workshops and networking for Patrick County nonprofit leaders and volunteers at Reynolds Homestead.",
+      "link": "https://reynoldshomestead.vt.edu/calendar.html"
+    },
+    {
+      "id": "holiday-arts-crafts-2026-11-14",
+      "title": "Holiday Arts & Crafts Show",
+      "category": "Arts & Culture",
+      "date": "2026-11-14",
+      "time": "10:00",
+      "endTime": "15:00",
+      "venue": "Reynolds Homestead",
+      "town": "Critz",
+      "description": "Holiday shopping from regional artisans and makers at the Reynolds Homestead arts and crafts show.",
+      "link": "https://reynoldshomestead.vt.edu/calendar.html"
+    },
+    {
+      "id": "victorian-christmas-2026-12-13",
+      "title": "Victorian Christmas Open House",
+      "category": "Holiday",
+      "date": "2026-12-13",
+      "venue": "Reynolds Homestead",
+      "town": "Critz",
+      "description": "Reynolds Homestead's signature holiday open house - the 1843 home decked out in Victorian Christmas finery, with music and refreshments.",
+      "link": "https://reynoldshomestead.vt.edu/calendar.html"
     }
   ]
 }

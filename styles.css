@@ -143,6 +143,20 @@ img { max-width: 100%; }
 }
 .empty-state { text-align: center; color: var(--muted); padding: 50px 20px; }
 
+/* Volunteer callouts */
+.vol-flag {
+  display: inline-block; font-size: 0.75rem; font-weight: 700; color: var(--accent-dark);
+  background: #fdf3df; border: 1px solid #eed9a9; border-radius: 999px;
+  padding: 1px 9px; margin-bottom: 4px;
+}
+.m-volunteer {
+  background: #fdf3df; border: 1px solid #eed9a9; border-radius: 10px;
+  padding: 14px 16px; margin: 14px 0;
+}
+.m-volunteer strong { display: block; margin-bottom: 4px; color: var(--accent-dark); }
+.m-volunteer p { margin: 0 0 10px; font-size: 0.92rem; }
+.m-volunteer .button { font-size: 0.85rem; padding: 8px 14px; }
+
 /* Category colors */
 .cat-festivals    { background: #d98324; }
 .cat-live-music   { background: #7c5cbf; }
