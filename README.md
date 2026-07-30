@@ -44,8 +44,8 @@ Alternative: Netlify drag-and-drop (no GitHub needed — drag this folder onto a
 Realistic expectations for a rural county site: traffic will likely be hundreds to a few thousand visits/month at first. That's worth almost nothing to Google AdSense (~$2–10 per thousand pageviews → maybe $5–30/month) but it is worth real money to **local businesses**, because the audience is exactly their customers.
 
 **Plan A — direct local sponsorships (do this first):**
-- `advertise.html` is your sales page: $25 / $50 / $100 per month tiers (edit freely).
-- Five local sponsors at $50/month = $250/month — that covers hosting (free), the domain (~$30/yr), and pays you for your time.
+- `advertise.html` is your sales page: $10 / $20 / $40 per month tiers, or annual at 10x monthly (two months free). Edit freely.
+- Ten local sponsors averaging $20/month = $200/month — that covers hosting (free), the domain (~$30/yr), and pays you for your time. At these prices the ask is easy; volume is the game.
 - Best first prospects: restaurants, orchards/wineries, insurance & realty offices, banks, the funeral home, anyone who already buys ads in the local paper. The Rotary/Chamber network is the natural channel.
 - To place a sponsor: replace an `.ad-slot` placeholder in `index.html` with their logo + link.
 
