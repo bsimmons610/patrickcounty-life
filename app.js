@@ -2,7 +2,7 @@
 (function () {
   "use strict";
 
-  var CATEGORIES = ["Festivals", "Live Music", "Outdoors", "Food & Farm", "Family", "Arts & Culture", "Community", "Holiday"];
+  var CATEGORIES = ["Festivals", "Live Music", "Outdoors", "Food & Farm", "Family", "Sports", "Arts & Culture", "Community", "Holiday"];
   var DOW = { Sunday: 0, Monday: 1, Tuesday: 2, Wednesday: 3, Thursday: 4, Friday: 5, Saturday: 6 };
   var DAY_NAMES = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
   var MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];

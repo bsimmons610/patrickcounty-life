@@ -1,5 +1,5 @@
 {
-  "_note": "Use admin.html to generate entries (recurs: freq weekly; freq monthly with week 1-4 or 'last'; or dates:[...] list). STILL-UNVERIFIED placeholders: trunk-or-treat-2026, veterans-day-2026, christmas-parade-2026. Everything else verified (sources: organizers, Facebook events, The Enterprise, county/town sites, visitpatrickcounty.org feed).",
+  "_note": "Use admin.html to generate entries (recurs: freq weekly; freq monthly with week 1-4 or 'last'; or dates:[...] list). STILL-UNVERIFIED placeholders: trunk-or-treat-2026, veterans-day-2026, christmas-parade-2026. Everything else verified (sources: organizers, Facebook events, The Enterprise, county/town sites, visitpatrickcounty.org feed, MaxPreps for PCHS sports).",
   "events": [
     {
       "id": "kibler-valley-river-run-2026",
@@ -1553,6 +1553,247 @@
       "town": "Critz",
       "description": "Reynolds Homestead's signature holiday open house - the 1843 home decked out in Victorian Christmas finery, with music and refreshments.",
       "link": "https://reynoldshomestead.vt.edu/calendar.html"
+    },
+    {
+      "id": "cougars-fb-2026-08-28-martinsville",
+      "title": "Cougars Football vs. Martinsville",
+      "category": "Sports",
+      "date": "2026-08-28",
+      "time": "19:00",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Friday night varsity football: the Cougars host Martinsville. Region matchup. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/football/schedule/"
+    },
+    {
+      "id": "cougars-fb-2026-09-04-north-surry",
+      "title": "Cougars Football at North Surry",
+      "category": "Sports",
+      "date": "2026-09-04",
+      "time": "19:00",
+      "venue": "Away game",
+      "town": "",
+      "description": "The Cougars travel to North Surry for Friday night varsity football. Check PCHS athletics for venue and details.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/football/schedule/"
+    },
+    {
+      "id": "cougars-fb-2026-09-11-north-stokes",
+      "title": "Cougars Football vs. North Stokes",
+      "category": "Sports",
+      "date": "2026-09-11",
+      "time": "19:00",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Friday night varsity football: the Cougars host North Stokes. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/football/schedule/"
+    },
+    {
+      "id": "cougars-fb-2026-09-18-chatham",
+      "title": "Cougars Football at Chatham",
+      "category": "Sports",
+      "date": "2026-09-18",
+      "time": "19:00",
+      "venue": "Away game",
+      "town": "",
+      "description": "The Cougars travel to Chatham for Friday night varsity football. Check PCHS athletics for venue and details.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/football/schedule/"
+    },
+    {
+      "id": "cougars-fb-2026-09-25-carroll-county",
+      "title": "Cougars Football vs. Carroll County",
+      "category": "Sports",
+      "date": "2026-09-25",
+      "time": "19:00",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Friday night varsity football: the Cougars host Carroll County. Region matchup. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/football/schedule/"
+    },
+    {
+      "id": "cougars-fb-2026-10-02-floyd-county",
+      "title": "Cougars Football at Floyd County",
+      "category": "Sports",
+      "date": "2026-10-02",
+      "time": "19:00",
+      "venue": "Away game",
+      "town": "",
+      "description": "The Cougars travel to Floyd County for Friday night varsity football. Region matchup. Check PCHS athletics for venue and details.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/football/schedule/"
+    },
+    {
+      "id": "cougars-fb-2026-10-09-radford",
+      "title": "Cougars Football vs. Radford",
+      "category": "Sports",
+      "date": "2026-10-09",
+      "time": "19:00",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Friday night varsity football: the Cougars host Radford. Region matchup. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/football/schedule/"
+    },
+    {
+      "id": "cougars-fb-2026-10-16-nelson-county",
+      "title": "Cougars Football at Nelson County",
+      "category": "Sports",
+      "date": "2026-10-16",
+      "time": "19:00",
+      "venue": "Away game",
+      "town": "",
+      "description": "The Cougars travel to Nelson County for Friday night varsity football. Check PCHS athletics for venue and details.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/football/schedule/"
+    },
+    {
+      "id": "cougars-fb-2026-10-23-glenvar",
+      "title": "Cougars Football vs. Glenvar",
+      "category": "Sports",
+      "date": "2026-10-23",
+      "time": "19:00",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Friday night varsity football: the Cougars host Glenvar. Region matchup. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/football/schedule/"
+    },
+    {
+      "id": "cougars-fb-2026-10-30-james-river",
+      "title": "Cougars Football at James River",
+      "category": "Sports",
+      "date": "2026-10-30",
+      "time": "19:00",
+      "venue": "Away game",
+      "town": "",
+      "description": "The Cougars travel to James River for Friday night varsity football. Region matchup. Check PCHS athletics for venue and details.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/football/schedule/"
+    },
+    {
+      "id": "cougars-vb-2026-08-22-bassett",
+      "title": "Cougars Volleyball vs. Bassett & Blacksburg",
+      "category": "Sports",
+      "date": "2026-08-22",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Saturday tri-match: Bassett at 10 AM, Blacksburg to follow. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/volleyball/schedule/",
+      "time": "10:00"
+    },
+    {
+      "id": "cougars-vb-2026-08-25-bassett",
+      "title": "Cougars Volleyball vs. Bassett",
+      "category": "Sports",
+      "date": "2026-08-25",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Varsity volleyball: the Cougars host Bassett. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/volleyball/schedule/",
+      "time": "19:00"
+    },
+    {
+      "id": "cougars-vb-2026-09-03-north",
+      "title": "Cougars Volleyball vs. North Stokes",
+      "category": "Sports",
+      "date": "2026-09-03",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Varsity volleyball: the Cougars host North Stokes. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/volleyball/schedule/",
+      "time": "18:30"
+    },
+    {
+      "id": "cougars-vb-2026-09-08-carroll",
+      "title": "Cougars Volleyball vs. Carroll County",
+      "category": "Sports",
+      "date": "2026-09-08",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Varsity volleyball: the Cougars host Carroll County. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/volleyball/schedule/",
+      "time": "19:00"
+    },
+    {
+      "id": "cougars-vb-2026-09-15-radford",
+      "title": "Cougars Volleyball vs. Radford",
+      "category": "Sports",
+      "date": "2026-09-15",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Varsity volleyball: the Cougars host Radford. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/volleyball/schedule/",
+      "time": "19:00"
+    },
+    {
+      "id": "cougars-vb-2026-09-22-glenvar",
+      "title": "Cougars Volleyball vs. Glenvar",
+      "category": "Sports",
+      "date": "2026-09-22",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Varsity volleyball: the Cougars host Glenvar. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/volleyball/schedule/",
+      "time": "19:00"
+    },
+    {
+      "id": "cougars-vb-2026-09-28-mount",
+      "title": "Cougars Volleyball vs. Mount Airy",
+      "category": "Sports",
+      "date": "2026-09-28",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Varsity volleyball: the Cougars host Mount Airy. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/volleyball/schedule/",
+      "time": "19:00"
+    },
+    {
+      "id": "cougars-vb-2026-10-05-galax",
+      "title": "Cougars Volleyball vs. Galax",
+      "category": "Sports",
+      "date": "2026-10-05",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Varsity volleyball: the Cougars host Galax. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/volleyball/schedule/",
+      "time": "18:45"
+    },
+    {
+      "id": "cougars-vb-2026-10-06-floyd",
+      "title": "Cougars Volleyball vs. Floyd County",
+      "category": "Sports",
+      "date": "2026-10-06",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Varsity volleyball: the Cougars host Floyd County. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/volleyball/schedule/",
+      "time": "19:00"
+    },
+    {
+      "id": "cougars-vb-2026-10-13-martinsville",
+      "title": "Cougars Volleyball vs. Martinsville",
+      "category": "Sports",
+      "date": "2026-10-13",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Varsity volleyball: the Cougars host Martinsville. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/volleyball/schedule/",
+      "time": "19:00"
+    },
+    {
+      "id": "cougars-vb-2026-10-20-james",
+      "title": "Cougars Volleyball vs. James River",
+      "category": "Sports",
+      "date": "2026-10-20",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Varsity volleyball: the Cougars host James River. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/volleyball/schedule/",
+      "time": "19:00"
+    },
+    {
+      "id": "first-day-of-school-2026",
+      "title": "First Day of School",
+      "category": "Family",
+      "date": "2026-08-11",
+      "venue": "Patrick County Public Schools",
+      "town": "Countywide",
+      "description": "First day of the 2026-27 school year for Patrick County students.",
+      "link": "https://www.patrick.k12.va.us/"
     }
   ]
 }
