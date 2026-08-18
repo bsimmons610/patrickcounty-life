@@ -461,13 +461,22 @@
       "endTime": "19:00",
       "venue": "Downtown Stuart",
       "town": "Stuart",
-      "description": "Evening edition of the farmers market: fresh produce, eggs, baked goods, and handcrafted items. Tuesdays through the season - check the market Facebook page to confirm dates.",
+      "description": "Evening edition of the farmers market: fresh produce, eggs, baked goods, and handcrafted items.",
       "recurs": {
         "freq": "weekly",
         "day": "Tuesday",
         "from": "2026-07-14",
-        "until": "2026-09-29"
+        "until": "2026-08-11"
       }
+    },
+    {
+      "id": "evening-market-canceled-2026",
+      "title": "CANCELED: Stuart Evening Farmers' Market",
+      "category": "Food & Farm",
+      "date": "2026-08-18",
+      "venue": "Downtown Stuart",
+      "town": "Stuart",
+      "description": "The Tuesday evening farmers market has been canceled for the remainder of 2026. The Friday morning market (8 AM to noon at 320 Chestnut Ave) continues as usual through October."
     },
     {
       "id": "school-board-2026-07-14",
