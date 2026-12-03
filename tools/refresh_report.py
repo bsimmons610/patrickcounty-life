@@ -13,7 +13,7 @@ Purely read-only: prints a report, changes nothing.
 import json
 import re
 import urllib.request
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -72,6 +72,9 @@ ALIASES = {
     'holiday arts crafts show': 'holiday-arts-crafts-2026-11-14',
     'victorian christmas open house': 'victorian-christmas-2026-12-13',
     'reynolds homestead advisory board meeting': None,
+    '1 year celebration ribbon cutting naan stop': 'naan-stop-anniversary-2026-12-03',
+    '2026 grand illumination': 'grand-illumination-2026-12-04',
+    'friends fairy stone s new year s eve party': 'friends-fairy-stone-nye-2026',
 }
 
 
@@ -88,7 +91,10 @@ def site_events():
 
 def site_dates(e):
     if 'date' in e:
-        return {e['date']}
+        start = datetime.strptime(e['date'], '%Y-%m-%d')
+        end = datetime.strptime(e.get('endDate', e['date']), '%Y-%m-%d')
+        return {(start + timedelta(days=i)).strftime('%Y-%m-%d')
+                for i in range((end - start).days + 1)}
     r = e.get('recurs', {})
     if 'dates' in r:
         return set(r['dates'])

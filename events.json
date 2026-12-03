@@ -1,5 +1,5 @@
 {
-  "_note": "Use admin.html to generate entries (recurs: freq weekly; freq monthly with week 1-4 or 'last'; or dates:[...] list). STILL-UNVERIFIED placeholders: trunk-or-treat-2026, veterans-day-2026, christmas-parade-2026. Everything else verified (sources: organizers, Facebook events, The Enterprise, county/town sites, visitpatrickcounty.org feed, MaxPreps for PCHS sports).",
+  "_note": "Use admin.html to generate entries (recurs: freq weekly; freq monthly with week 1-4 or 'last'; or dates:[...] list). STILL-UNVERIFIED placeholders (both now past): trunk-or-treat-2026, veterans-day-2026. Everything else verified (sources: organizers, Facebook events, The Enterprise, county/town sites, visitpatrickcounty.org feed, MaxPreps for PCHS sports).",
   "events": [
     {
       "id": "kibler-valley-river-run-2026",
@@ -237,13 +237,15 @@
     },
     {
       "id": "christmas-parade-2026",
-      "title": "Stuart Christmas Parade",
+      "title": "54th Annual Patrick County Christmas Parade",
       "category": "Holiday",
       "date": "2026-12-05",
       "time": "14:00",
-      "venue": "Main Street",
+      "venue": "Main Street, downtown Stuart",
       "town": "Stuart",
-      "description": "Floats, fire trucks, marching bands, and Santa himself rolling down Main Street to kick off the Christmas season."
+      "description": "Floats, fire trucks, bands, horses, and Santa through downtown Stuart - the centerpiece of Hometown Christmas, presented by One Family Productions. Steps off at 2 PM; rain date Sunday, Dec. 6. Entrants line up from noon on Wood Brothers Drive (judging at 1:15). Late entries $25 - forms at bit.ly/PCChristmasParade2026, the town office, visitors center, or Chamber.",
+      "link": "https://www.facebook.com/events/1126453417021418/",
+      "featured": true
     },
     {
       "id": "bos-business-2026-07-13",
@@ -547,7 +549,7 @@
         "freq": "weekly",
         "day": "Friday",
         "from": "2026-07-10",
-        "until": "2026-12-25"
+        "until": "2027-01-29"
       },
       "time": "18:30",
       "endTime": "21:00",
@@ -1384,11 +1386,24 @@
       "id": "book-bingo-2026-08-12",
       "title": "Book Bingo at the Library",
       "category": "Family",
-      "date": "2026-08-12",
       "time": "10:30",
       "venue": "Patrick County Library",
       "town": "Stuart",
-      "description": "Free monthly bingo at the Patrick County Library - winners take home books."
+      "description": "Free bingo on the second Wednesday of the month at the Patrick County Library - prizes come from the book sale room. Ages 8-108, no registration.",
+      "recurs": {
+        "dates": [
+          "2026-08-12",
+          "2026-12-09",
+          "2027-01-13",
+          "2027-02-10",
+          "2027-03-10",
+          "2027-04-14",
+          "2027-05-12",
+          "2027-06-09"
+        ]
+      },
+      "endTime": "11:30",
+      "link": "https://www.facebook.com/events/1741629430215246/"
     },
     {
       "id": "ararat-ruritan-rook",
@@ -1424,13 +1439,16 @@
       "recurs": {
         "dates": [
           "2026-07-28",
-          "2026-07-29"
+          "2026-07-29",
+          "2026-12-08",
+          "2026-12-15"
         ]
       },
       "time": "09:00",
       "venue": "Mayo River Rail Trail",
       "town": "Stuart",
-      "description": "Morning group walks on the Mayo River Rail Trail with the Patrick County Library's summer walking club."
+      "description": "Morning group walks on the Mayo River Rail Trail with the Patrick County Library's summer walking club.",
+      "link": "https://www.patrickchamber.com/extra.cfm?eventID=13840"
     },
     {
       "id": "mobile-food-pantry",
@@ -1597,8 +1615,10 @@
       "date": "2026-12-13",
       "venue": "Reynolds Homestead",
       "town": "Critz",
-      "description": "Reynolds Homestead's signature holiday open house - the 1843 home decked out in Victorian Christmas finery, with music and refreshments.",
-      "link": "https://reynoldshomestead.vt.edu/calendar.html"
+      "description": "Free holiday open house at the 1843 Reynolds Homestead: docent-led tours of the period-decorated home, plus music, crafts, and light refreshments - and a handcrafted Victorian Christmas ornament to take home.",
+      "link": "https://www.facebook.com/events/1096352602791767/",
+      "time": "13:00",
+      "endTime": "16:00"
     },
     {
       "id": "cougars-fb-2026-08-28-martinsville",
@@ -2175,6 +2195,898 @@
       "town": "Stuart",
       "description": "New this year: walk, run, or jog a 5K through Stuart before the Apple Dumpling Festival begins.",
       "link": "https://www.facebook.com/events/1075015251872653"
+    },
+    {
+      "id": "hometown-christmas-2026",
+      "title": "Hometown Christmas in Stuart",
+      "category": "Holiday",
+      "date": "2026-12-04",
+      "endDate": "2026-12-05",
+      "venue": "Downtown Stuart",
+      "town": "Stuart",
+      "description": "Stuart's town-wide kickoff to the holidays. Friday: Grand Illumination of the community Christmas tree at the courthouse at 6 PM, with Main Street shops open late. Saturday: Holiday Bazaar, Breakfast with Santa, the Stuart Elementary PTO Winter Blender, the Mistletoe Market, a library open house with a movie and Santa, free hot chocolate at Circle K (1-4 PM), and the Christmas Parade at 2 PM. Details at patrickchamber.com.",
+      "link": "https://www.facebook.com/events/2243950106335324/",
+      "featured": true
+    },
+    {
+      "id": "grand-illumination-2026-12-04",
+      "title": "Grand Illumination of the Community Christmas Tree",
+      "category": "Holiday",
+      "date": "2026-12-04",
+      "time": "18:00",
+      "endTime": "19:30",
+      "venue": "Patrick County Courthouse, 100 N Main St",
+      "town": "Stuart",
+      "description": "The official kickoff to Hometown Christmas: the community tree - grown at Ayers-Kreh Christmas Tree Farm here in Patrick County - lights up in front of the courthouse. Main Street shops stay open late with treats and gifts.",
+      "link": "https://stuartva.org/event/grand-illumination-of-the-community-christmas-tree-at-the-courthouse/"
+    },
+    {
+      "id": "breakfast-with-santa-2026-12-05",
+      "title": "Breakfast with Santa",
+      "category": "Family",
+      "date": "2026-12-05",
+      "time": "08:30",
+      "endTime": "10:30",
+      "venue": "The Landmark Center",
+      "town": "Stuart",
+      "description": "Breakfast with Santa during Hometown Christmas weekend. Reservations recommended.",
+      "link": "https://www.facebook.com/events/2243950106335324/"
+    },
+    {
+      "id": "holiday-bazaar-living-water-2026-12-05",
+      "title": "Holiday Bazaar",
+      "category": "Holiday",
+      "date": "2026-12-05",
+      "time": "08:00",
+      "endTime": "14:00",
+      "venue": "Stuart Church of Living Water",
+      "town": "Stuart",
+      "description": "Holiday bazaar at Stuart Church of Living Water, part of Hometown Christmas weekend.",
+      "link": "https://www.facebook.com/events/2243950106335324/"
+    },
+    {
+      "id": "mistletoe-market-2026-12-05",
+      "title": "Mistletoe Market",
+      "category": "Food & Farm",
+      "date": "2026-12-05",
+      "time": "10:00",
+      "endTime": "13:00",
+      "venue": "Stuart Farmers' Market, 320 Chestnut Ave",
+      "town": "Stuart",
+      "description": "The farmers' market's annual holiday edition: everything grown, sewn, or handmade by market vendors - holiday decor, meats, coffee, baked goods, and gifts.",
+      "link": "https://www.facebook.com/events/1674825804261150/"
+    },
+    {
+      "id": "library-holiday-open-house-2026-12-05",
+      "title": "Library Holiday Open House with Movie & Santa",
+      "category": "Family",
+      "date": "2026-12-05",
+      "time": "10:15",
+      "endTime": "13:30",
+      "venue": "Patrick County Library, 116 W Blue Ridge St",
+      "town": "Stuart",
+      "description": "Holiday open house at the Patrick County Library with a movie and a visit from Santa, part of Hometown Christmas weekend.",
+      "link": "https://www.facebook.com/events/2243950106335324/"
+    },
+    {
+      "id": "naan-stop-anniversary-2026-12-03",
+      "title": "Naan Stop 1-Year Celebration & Ribbon Cutting",
+      "category": "Community",
+      "date": "2026-12-03",
+      "time": "11:00",
+      "endTime": "12:00",
+      "venue": "Naan Stop, 141 N Main St",
+      "town": "Stuart",
+      "description": "Help Naan Stop celebrate its first anniversary in downtown Stuart with a ribbon cutting.",
+      "link": "https://www.facebook.com/events/2072652060051318/"
+    },
+    {
+      "id": "nutcracker-land-of-sweets-2026-12-03",
+      "title": "The Nutcracker: Land of Sweets",
+      "category": "Arts & Culture",
+      "date": "2026-12-03",
+      "time": "18:00",
+      "venue": "Reynolds Homestead",
+      "town": "Critz",
+      "description": "Southern Appalachian Dance Collective performs the Land of Sweets act of The Nutcracker - the Sweets dances, Waltz of the Flowers, and the Sugar Plum Fairy - at the Reynolds Homestead. Tickets $12, in advance at the Homestead or at the door.",
+      "link": "https://www.facebook.com/events/1123219560080582/"
+    },
+    {
+      "id": "board-games-library-2026-12-04",
+      "title": "Board Games Between the Stacks",
+      "category": "Family",
+      "date": "2026-12-04",
+      "time": "10:30",
+      "endTime": "12:00",
+      "venue": "Patrick County Library, 116 W Blue Ridge St",
+      "town": "Stuart",
+      "description": "Free drop-in board games at the library - UNO, Connect 4, chess, Scrabble, Monopoly, and more. Ages 6-106, no registration. Held first Fridays and third Wednesdays.",
+      "link": "https://www.facebook.com/events/1873943447347532/"
+    },
+    {
+      "id": "board-games-library-2026-12-16",
+      "title": "Board Games Between the Stacks",
+      "category": "Family",
+      "date": "2026-12-16",
+      "time": "14:30",
+      "endTime": "16:30",
+      "venue": "Patrick County Library, 116 W Blue Ridge St",
+      "town": "Stuart",
+      "description": "Free drop-in board games at the library - UNO, Connect 4, chess, Scrabble, Monopoly, and more. Ages 6-106, no registration. Held first Fridays and third Wednesdays.",
+      "link": "https://www.facebook.com/events/1873943447347532/"
+    },
+    {
+      "id": "deck-the-door-2026-12-05",
+      "title": "Deck the Door: Door Hanger Workshop",
+      "category": "Arts & Culture",
+      "date": "2026-12-05",
+      "time": "11:00",
+      "endTime": "13:00",
+      "venue": "Hammer & Stain, 334 Patrick Ave",
+      "town": "Stuart",
+      "description": "Paint a wooden Christmas or winter door hanger - penguin, wreath, Grinch, cardinal, or nativity - with all supplies, hanger, and bow included. No experience needed; advance registration required, spaces limited.",
+      "link": "https://www.facebook.com/events/1567091075437524/"
+    },
+    {
+      "id": "holiday-ceramic-workshop",
+      "title": "Holiday Ceramic Workshop",
+      "category": "Arts & Culture",
+      "recurs": {
+        "dates": [
+          "2026-12-10",
+          "2026-12-12"
+        ]
+      },
+      "time": "18:00",
+      "endTime": "20:00",
+      "venue": "Hammer & Stain, 334 Patrick Ave",
+      "town": "Stuart",
+      "description": "Paint a classic lighted Christmas ceramic - tree, wreath, or gnome tree - and take it home the same night (no kiln firing). All supplies and instruction provided; reserve through Hammer & Stain.",
+      "link": "https://www.facebook.com/events/1058890297215830/"
+    },
+    {
+      "id": "woolwine-christmas-of-many-colors-2026-12-06",
+      "title": "A Christmas of Many Colors",
+      "category": "Holiday",
+      "date": "2026-12-06",
+      "time": "16:00",
+      "endTime": "18:00",
+      "venue": "Woolwine Volunteer Fire Department, 9912 Woolwine Hwy",
+      "town": "Woolwine",
+      "description": "Woolwine Community and Ruritan Club's family Christmas: trees decorated by each Woolwine Elementary class, America's 250th tree, silent auction, caroling, crafts, pictures with Santa, cookie decorating, and a community tree lighting at 6 PM.",
+      "link": "https://www.patrickchamber.com/extra.cfm?eventID=13801"
+    },
+    {
+      "id": "rising-talent-open-mic",
+      "title": "Rising Talent Open Mic",
+      "category": "Arts & Culture",
+      "recurs": {
+        "freq": "monthly",
+        "week": 1,
+        "day": "Monday",
+        "from": "2026-12-07",
+        "until": "2027-03-01"
+      },
+      "time": "17:00",
+      "endTime": "20:00",
+      "venue": "Uptown Stagecoach, 121 N Main St",
+      "town": "Stuart",
+      "description": "First-Monday open mic for musicians, singers, comedians, poets, and performers of all ages - youth encouraged; adults may sign up to perform after 6:30. Pub menu available. Sign up at forms.gle/FWcGHqdWhMc7KNVDA.",
+      "link": "https://www.facebook.com/events/1011362634770916/"
+    },
+    {
+      "id": "storytime-at-the-homestead-2026-12-11",
+      "title": "Storytime at the Homestead",
+      "category": "Family",
+      "date": "2026-12-11",
+      "time": "10:30",
+      "endTime": "11:30",
+      "venue": "Reynolds Homestead",
+      "town": "Critz",
+      "description": "Children's storytime at the Reynolds Homestead with the Blue Ridge Regional Library.",
+      "link": "https://reynoldshomestead.vt.edu/calendar.html"
+    },
+    {
+      "id": "dehart-festival-of-lights-2026",
+      "title": "DeHart Park Festival of Lights",
+      "category": "Holiday",
+      "date": "2026-12-11",
+      "endDate": "2026-12-23",
+      "time": "18:00",
+      "venue": "DeHart Park, 212 Wood Brothers Dr",
+      "town": "Stuart",
+      "description": "One of Patrick County's favorite traditions: holiday light displays at DeHart Park nightly Dec. 11-23 - 6-9 PM Fridays and Saturdays, 6-8 PM Sunday through Thursday. All proceeds go to park improvements.",
+      "featured": true
+    },
+    {
+      "id": "jack-davis-reid-2026-12-11",
+      "title": "Jack & Davis Reid in Concert",
+      "category": "Live Music",
+      "date": "2026-12-11",
+      "time": "19:30",
+      "venue": "Patrick County High School Auditorium, 215 Cougar Ln",
+      "town": "Stuart",
+      "description": "The Stuart Ruritan Club presents Jack and Davis Reid in concert. Tickets: call or text 276-229-6931 or email StuartRuritans@gmail.com.",
+      "link": "https://www.facebook.com/events/2227475118038169/"
+    },
+    {
+      "id": "banjorama-2026-12-12",
+      "title": "Sammy Shelor's Banjorama",
+      "category": "Live Music",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "endTime": "21:00",
+      "venue": "Patrick County High School Auditorium, 215 Cougar Ln",
+      "town": "Stuart",
+      "description": "Free bluegrass night from the Patrick County Music Association featuring Lonesome River Band's Sammy Shelor, with Starlett & The Bluegrass Knights and other regional musicians. Doors 5 PM, music 6 PM. Food available; donations appreciated.",
+      "link": "https://patrickchamber.com/extra.cfm?eventID=13727"
+    },
+    {
+      "id": "fairy-stone-festival-of-trees-2026",
+      "title": "Festival of Trees",
+      "category": "Holiday",
+      "date": "2026-12-12",
+      "endDate": "2026-12-13",
+      "time": "10:00",
+      "endTime": "15:00",
+      "venue": "Fayerdale Hall, Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "Second annual: local organizations decorate holiday trees, and you vote by leaving donations under your favorite - unexpired non-perishable food for the Disaster Relief Food Ministry, or unopened pet food for the Franklin County Humane Society. Public viewing 10 AM-3 PM both days.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-07-18-18-12-06-886120-al5"
+    },
+    {
+      "id": "friends-fairy-stone-nye-2026",
+      "title": "New Year's Eve Party with the Friends of Fairy Stone",
+      "category": "Community",
+      "date": "2026-12-31",
+      "time": "20:00",
+      "endTime": "23:30",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "Two-step into 2027 with the Friends of Fairy Stone. Bring your own beer or wine; 21 and over. Tickets on Eventbrite.",
+      "link": "https://www.eventbrite.com/e/friends-of-fairy-stones-new-years-eve-party-tickets-2004548578760"
+    },
+    {
+      "id": "fairy-stone-hunt-december",
+      "title": "Fairy Stone Hunt",
+      "category": "Family",
+      "recurs": {
+        "dates": [
+          "2026-12-04",
+          "2026-12-05",
+          "2026-12-06",
+          "2026-12-11",
+          "2026-12-13",
+          "2026-12-18",
+          "2026-12-19",
+          "2026-12-20"
+        ]
+      },
+      "time": "12:00",
+      "endTime": "13:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "Learn the legend of the park's naturally formed stone crosses, then drive to the hunt site to search for your own - surface finds may go home with you. Meets at Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-11-08-16-33-17-246055-76g"
+    },
+    {
+      "id": "goblintown-hike-2026-12-04",
+      "title": "Goblintown Iron Mine Hike",
+      "category": "Outdoors",
+      "date": "2026-12-04",
+      "time": "13:00",
+      "endTime": "14:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "Ranger-guided one-mile hike (moderate) along a finger of Fairy Stone Lake to an abandoned iron mine. Meets at the Visitor Center. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-11-08-16-38-40-672978-pn1"
+    },
+    {
+      "id": "welcome-campfire-2026-12-04",
+      "title": "Welcome Campfire",
+      "category": "Family",
+      "date": "2026-12-04",
+      "time": "19:00",
+      "endTime": "20:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "Meet fellow campers by the fire with a ranger - park history and fire-starting tips. Amphitheater fire ring. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-11-08-16-39-14-392295-mli"
+    },
+    {
+      "id": "whiskey-run-hike",
+      "title": "Whiskey Run Guided Hike",
+      "category": "Outdoors",
+      "recurs": {
+        "dates": [
+          "2026-12-05",
+          "2026-12-13"
+        ]
+      },
+      "time": "09:00",
+      "endTime": "10:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "1.5-mile ranger hike on Stuart's Knob telling how Fayerdale went from mining to moonshining. Slippery in spots - wear sturdy shoes. Meets at Stuart's Knob Trailhead. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-11-08-16-39-52-280886-inp"
+    },
+    {
+      "id": "magic-tricks-and-trees",
+      "title": "Magic Tricks and Trees",
+      "category": "Family",
+      "recurs": {
+        "dates": [
+          "2026-12-05",
+          "2026-12-19"
+        ]
+      },
+      "time": "14:00",
+      "endTime": "15:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "A ranger uses magic tricks to reveal how trees heal, grow strong, and fuel the economy - and how invasive species threaten them. Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-11-08-16-41-27-779056-09c"
+    },
+    {
+      "id": "magic-tricks-and-trees-2026-12-12",
+      "title": "Magic Tricks and Trees",
+      "category": "Family",
+      "date": "2026-12-12",
+      "time": "15:00",
+      "endTime": "16:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "A ranger uses magic tricks to reveal how trees heal, grow strong, and fuel the economy - and how invasive species threaten them. Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-11-08-16-50-51-510258-vdr"
+    },
+    {
+      "id": "moonshine-murders-2026-12-05",
+      "title": "Moonshine Murders",
+      "category": "Arts & Culture",
+      "date": "2026-12-05",
+      "time": "15:00",
+      "endTime": "16:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "The feuds and killings over moonshine that rocked Fayerdale in the 1920s and '30s. Recommended for ages 15 and up. Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-11-08-16-42-04-640247-h8m"
+    },
+    {
+      "id": "moonshine-murders-2026-12-12",
+      "title": "Moonshine Murders",
+      "category": "Arts & Culture",
+      "date": "2026-12-12",
+      "time": "14:00",
+      "endTime": "15:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "The feuds and killings over moonshine that rocked Fayerdale in the 1920s and '30s. Recommended for ages 15 and up. Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-11-08-16-50-25-888777-d2x"
+    },
+    {
+      "id": "moonshine-hollow-hike",
+      "title": "Moonshine Hollow Hike",
+      "category": "Outdoors",
+      "recurs": {
+        "dates": [
+          "2026-12-06",
+          "2026-12-12",
+          "2026-12-20"
+        ]
+      },
+      "time": "10:00",
+      "endTime": "11:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "Visit the remains of two historic moonshine stills with a ranger. Steep, uneven terrain - not recommended for small children. Meet at the Visitor Center, then drive to the trail. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-11-08-16-42-53-630814-zq1"
+    },
+    {
+      "id": "friends-fairy-stone-meeting-2026-12-06",
+      "title": "Friends of Fairy Stone Meeting",
+      "category": "Community",
+      "date": "2026-12-06",
+      "time": "14:00",
+      "endTime": "15:00",
+      "venue": "Fayerdale Hall, Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "Monthly meeting of the park's nonprofit friends group - ranger updates and event planning. New members welcome; FairyStoneFriends@gmail.com.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-08-06-17-47-11-340366-i8r"
+    },
+    {
+      "id": "raccoons-fairy-stone-2026-12-06",
+      "title": "Raccoons: Fairy Stone's Little Bandit",
+      "category": "Family",
+      "date": "2026-12-06",
+      "time": "14:00",
+      "endTime": "15:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "Little-known facts about raccoons and how they benefit people. Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-11-08-16-43-27-881018-8dk"
+    },
+    {
+      "id": "fayerdale-missing-town",
+      "title": "Fayerdale: The Missing Town",
+      "category": "Arts & Culture",
+      "recurs": {
+        "dates": [
+          "2026-12-06",
+          "2026-12-11",
+          "2026-12-13",
+          "2026-12-18",
+          "2026-12-19",
+          "2026-12-20"
+        ]
+      },
+      "time": "15:00",
+      "endTime": "16:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "The story of the boom town now under Fairy Stone Lake, followed by an optional two-mile guided hike (steep in parts) on the Iron Mine and Upper Stuart's Knob trails. Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-11-08-16-43-57-100064-1cr"
+    },
+    {
+      "id": "stuarts-knob-hike",
+      "title": "Stuart's Knob Trail Guided Hike",
+      "category": "Outdoors",
+      "recurs": {
+        "dates": [
+          "2026-12-11",
+          "2026-12-19"
+        ]
+      },
+      "time": "09:00",
+      "endTime": "10:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "1.5-mile ranger hike past an old iron mine to overlooks of Fairy Stone Lake and Bull Mountain; steep in places. Meets at Stuart's Knob Trailhead. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-11-08-16-45-11-501296-vn4"
+    },
+    {
+      "id": "opossum-fairy-stone-2026-12-11",
+      "title": "Opossum: The Marvelous Marsupial",
+      "category": "Family",
+      "date": "2026-12-11",
+      "time": "14:00",
+      "endTime": "15:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "Opossums roamed the earth with the dinosaurs - a ranger shares more little-known facts and how they benefit people. Shelter #3. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-11-08-16-45-45-742922-g9x"
+    },
+    {
+      "id": "whitetail-deer-2026-12-13",
+      "title": "Mysteries of the Whitetail Deer",
+      "category": "Family",
+      "date": "2026-12-13",
+      "time": "14:00",
+      "endTime": "15:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "How fawns hide from predators and how the white-tailed deer came back from the brink - with a real antler to handle. Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-11-08-16-51-53-376367-meu"
+    },
+    {
+      "id": "oak-hickory-hike-2026-12-18",
+      "title": "Oak Hickory Trail Guided Hike",
+      "category": "Outdoors",
+      "date": "2026-12-18",
+      "time": "09:00",
+      "endTime": "10:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "One-mile moderate ranger hike on the Oak Hickory Trail. Meets at Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-11-08-16-54-24-484207-gnw"
+    },
+    {
+      "id": "coyote-fairy-stone",
+      "title": "Coyote: The Newcomer",
+      "category": "Family",
+      "recurs": {
+        "dates": [
+          "2026-12-18",
+          "2026-12-20"
+        ]
+      },
+      "time": "14:00",
+      "endTime": "15:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "Coyotes aren't native to Virginia - a ranger explains their habits and how they got here. Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-11-08-16-54-55-097049-psk"
+    },
+    {
+      "id": "first-day-hike-fairy-stone-2027",
+      "title": "First Day Hike: Lakeshore Trail",
+      "category": "Outdoors",
+      "date": "2027-01-01",
+      "time": "09:00",
+      "endTime": "11:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "Start 2027 with a one-mile ranger hike (steep in spots) along Fairy Stone Lake, learning how the CCC built the lake, ending at the dam spillway. Meets at the Amphitheater Trailhead. Jan. 1 is a free parking day at all Virginia State Parks.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-10-26-14-38-16-013042-wqr"
+    },
+    {
+      "id": "school-board-2026-12-09",
+      "title": "Patrick County School Board Meeting",
+      "category": "Community",
+      "date": "2026-12-09",
+      "time": "17:30",
+      "venue": "School Board Office, 132 N Main St",
+      "town": "Stuart",
+      "description": "Regular meeting of the Patrick County School Board - note the Wednesday date. Open to the public.",
+      "link": "https://www.patrick.k12.va.us/division_information/patrick_county_school_board/2026_meeting_calendar"
+    },
+    {
+      "id": "eda-2026-12-10",
+      "title": "Economic Development Authority Meeting",
+      "category": "Community",
+      "date": "2026-12-10",
+      "time": "18:00",
+      "venue": "Veterans Memorial Administration Building, 106 Rucker St (2nd floor conference room)",
+      "town": "Stuart",
+      "description": "Monthly meeting of the Patrick County Economic Development Authority, with a public comment period. Open to the public.",
+      "link": "https://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_12102026-513"
+    },
+    {
+      "id": "tourism-council-2026-12-10",
+      "title": "Tourism Advisory Council Meeting",
+      "category": "Community",
+      "date": "2026-12-10",
+      "time": "18:00",
+      "venue": "Patrick & Henry Community College, Community Room",
+      "town": "Stuart",
+      "description": "Monthly meeting of the Patrick County Tourism Advisory Council. Open to the public.",
+      "link": "https://www.co.patrick.va.us/Calendar.aspx?EID=878"
+    },
+    {
+      "id": "planning-commission-2026-12-15",
+      "title": "CANCELED: Patrick County Planning Commission Meeting",
+      "category": "Community",
+      "date": "2026-12-15",
+      "time": "18:00",
+      "venue": "Patrick & Henry Community College, Community Room",
+      "town": "Stuart",
+      "description": "The December 15 Planning Commission meeting has been canceled, per the county calendar.",
+      "link": "https://www.co.patrick.va.us/Calendar.aspx?EID=890"
+    },
+    {
+      "id": "cpmt-2026-12-16",
+      "title": "Community Policy & Management Team Meeting",
+      "category": "Community",
+      "date": "2026-12-16",
+      "time": "14:00",
+      "endTime": "15:00",
+      "venue": "School Board Office, 132 N Main St",
+      "town": "Stuart",
+      "description": "Meeting of the county's Community Policy & Management Team (Children's Services Act). The public is invited.",
+      "link": "https://www.co.patrick.va.us/Calendar.aspx?EID=918"
+    },
+    {
+      "id": "early-dismissal-winter-break-2026",
+      "title": "Early Dismissal: Last Day Before Winter Break",
+      "category": "Family",
+      "date": "2026-12-18",
+      "venue": "Patrick County Public Schools",
+      "town": "Countywide",
+      "description": "Early dismissal ends the second quarter. Winter break runs Dec. 21 - Jan. 1; Jan. 4-5 are staff workdays, and students return Wednesday, Jan. 6.",
+      "link": "https://www.patrick.k12.va.us/"
+    },
+    {
+      "id": "schools-reopen-2027-01-06",
+      "title": "Schools Reopen After Winter Break",
+      "category": "Family",
+      "date": "2027-01-06",
+      "venue": "Patrick County Public Schools",
+      "town": "Countywide",
+      "description": "Patrick County students return from winter break; report cards go home.",
+      "link": "https://www.patrick.k12.va.us/"
+    },
+    {
+      "id": "cougars-bb-2026-12-05-mount-airy",
+      "title": "Cougars Basketball vs. Mount Airy",
+      "category": "Sports",
+      "date": "2026-12-05",
+      "time": "15:30",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Saturday doubleheader against Mount Airy (NC): girls tip at 3:30 PM, boys at 5 PM. Non-region. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/basketball/girls/schedule/"
+    },
+    {
+      "id": "cougars-gbb-2026-12-10-bassett",
+      "title": "Cougars Girls Basketball vs. Bassett",
+      "category": "Sports",
+      "date": "2026-12-10",
+      "time": "19:00",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "The Lady Cougars host Bassett. Non-region. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/basketball/girls/schedule/"
+    },
+    {
+      "id": "cougars-gbb-2026-12-11-george-washington",
+      "title": "Cougars Girls Basketball vs. George Washington",
+      "category": "Sports",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "The Lady Cougars host George Washington (Danville). Non-region. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/basketball/girls/schedule/"
+    },
+    {
+      "id": "cougars-bbb-2026-12-17-bassett",
+      "title": "Cougars Boys Basketball vs. Bassett",
+      "category": "Sports",
+      "date": "2026-12-17",
+      "time": "19:00",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "The Cougars host Bassett. Non-region. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/basketball/schedule/"
+    },
+    {
+      "id": "cougars-bb-2026-12-28",
+      "title": "Cougars Basketball: Holiday Home Games",
+      "category": "Sports",
+      "date": "2026-12-28",
+      "time": "17:00",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Girls host Cave Spring at 5 PM; the boys face Dayspring Christian Academy at 7 PM in a tournament game at PCHS. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/basketball/schedule/"
+    },
+    {
+      "id": "cougars-bb-2027-01-04-carroll-county",
+      "title": "Cougars Basketball vs. Carroll County",
+      "category": "Sports",
+      "date": "2027-01-04",
+      "time": "18:45",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Region doubleheader against Carroll County: girls at 6:45 PM, boys at 8:15 PM. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/basketball/girls/schedule/"
+    },
+    {
+      "id": "cougars-bbb-2027-01-08-radford",
+      "title": "Cougars Boys Basketball vs. Radford",
+      "category": "Sports",
+      "date": "2027-01-08",
+      "time": "19:00",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "The Cougars host Radford. Region matchup. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/basketball/schedule/"
+    },
+    {
+      "id": "blood-drive-2026-12-08",
+      "title": "American Red Cross Blood Drive",
+      "category": "Community",
+      "date": "2026-12-08",
+      "time": "10:00",
+      "endTime": "15:00",
+      "venue": "John D. Hooker Building",
+      "town": "Stuart",
+      "description": "Red Cross blood drive with a goal of 22 units, including two double-red donations.",
+      "link": "https://theenterprise.net/blood-drive-set-for-dec-8-2026-12-02/"
+    },
+    {
+      "id": "dobyns-breakfast-with-santa-2026-12-12",
+      "title": "Breakfast with Santa at Dobyns",
+      "category": "Family",
+      "date": "2026-12-12",
+      "time": "08:00",
+      "endTime": "11:00",
+      "venue": "Dobyns Community Club Building",
+      "town": "Stuart",
+      "description": "Dobyns Community Club's Breakfast with Santa: $12 per adult, kids eat free, with photos with Santa and goodie bags. Takeout: Valerie, 276-692-7835.",
+      "link": "https://www.patrickchamber.com/extra.cfm?eventID=13772"
+    },
+    {
+      "id": "ararat-ruritan-bingo",
+      "title": "Bingo at the Ararat Ruritan Club",
+      "category": "Community",
+      "recurs": {
+        "freq": "monthly",
+        "week": 3,
+        "day": "Saturday",
+        "from": "2026-12-19",
+        "until": "2027-01-16"
+      },
+      "time": "18:00",
+      "venue": "Ararat Ruritan Club, 4711 Ararat Hwy",
+      "town": "Ararat",
+      "description": "Third-Saturday bingo night - doors at 5 PM, games at 6. Concessions available; proceeds fund scholarships and community projects.",
+      "link": "https://www.patrickchamber.com/extra.cfm?eventID=10784"
+    },
+    {
+      "id": "wagon-wheel-jam",
+      "title": "Wagon Wheel Jam",
+      "category": "Arts & Culture",
+      "recurs": {
+        "freq": "monthly",
+        "week": 3,
+        "day": "Friday",
+        "from": "2026-12-18",
+        "until": "2027-01-15"
+      },
+      "time": "18:00",
+      "endTime": "22:00",
+      "venue": "Uptown Stagecoach, 121 N Main St",
+      "town": "Stuart",
+      "description": "Growing Patrick County's third-Friday showcase - all talent welcome: music, poetry, visual art, comedy, dance, and more.",
+      "link": "https://www.patrickchamber.com/extra.cfm?eventID=13482"
+    },
+    {
+      "id": "mosaic-lamp-workshop-2026-12-19",
+      "title": "Mosaic Lamp Workshop",
+      "category": "Arts & Culture",
+      "date": "2026-12-19",
+      "time": "14:00",
+      "venue": "Hammer & Stain, 334 Patrick Ave",
+      "town": "Stuart",
+      "description": "Build a Turkish-style mosaic table lamp from colorful glass tiles and beads. No experience needed; reserve a spot at hammerandstainva.com. Last class of 2026.",
+      "link": "https://www.patrickchamber.com/extra.cfm?eventID=13813"
+    },
+    {
+      "id": "mobile-food-pantry-meadows-of-dan-2026-12-26",
+      "title": "Mobile Food Pantry (Meadows of Dan)",
+      "category": "Community",
+      "date": "2026-12-26",
+      "time": "12:45",
+      "endTime": "13:30",
+      "venue": "Meadows of Dan Baptist Church, 2511 Jeb Stuart Hwy",
+      "town": "Meadows of Dan",
+      "description": "The Disaster Relief Food Ministry's second mobile pantry stop of the day, after Ararat.",
+      "link": "https://www.patrickchamber.com/extra.cfm?eventID=13104"
+    },
+    {
+      "id": "food-for-fines-2026",
+      "title": "Food for Fines: Cans with a Cause",
+      "category": "Community",
+      "date": "2026-12-01",
+      "endDate": "2026-12-31",
+      "venue": "Patrick County Library, 116 W Blue Ridge St",
+      "town": "Stuart",
+      "description": "All month, bring canned or boxed food to the library to reduce overdue fines. Donations go to the Patrick County Community Food Bank and the Martinsville-Henry County Salvation Army pantry.",
+      "link": "https://www.patrickchamber.com/extra.cfm?eventID=13832"
+    },
+    {
+      "id": "sit-and-stitch",
+      "title": "Sit and Stitch",
+      "category": "Arts & Culture",
+      "recurs": {
+        "dates": [
+          "2026-12-04",
+          "2026-12-18"
+        ]
+      },
+      "time": "11:00",
+      "endTime": "13:00",
+      "venue": "Patrick County Library, 116 W Blue Ridge St",
+      "town": "Stuart",
+      "description": "First- and third-Friday fiber-arts circle for any skill level. Free; bring your own project. Ages 12+.",
+      "link": "https://www.patrickchamber.com/extra.cfm?eventID=13577"
+    },
+    {
+      "id": "lego-club",
+      "title": "Lego Club",
+      "category": "Family",
+      "recurs": {
+        "dates": [
+          "2026-12-07",
+          "2026-12-21"
+        ]
+      },
+      "time": "16:00",
+      "venue": "Patrick County Library, 116 W Blue Ridge St",
+      "town": "Stuart",
+      "description": "Lego Club on the first and third Mondays at the library. Ages 6+, free, no registration.",
+      "link": "https://www.patrickchamber.com/extra.cfm?eventID=12948"
+    },
+    {
+      "id": "open-art-studio-2026-12-08",
+      "title": "Open Art Studio",
+      "category": "Arts & Culture",
+      "date": "2026-12-08",
+      "time": "11:00",
+      "venue": "Patrick County Library, 116 W Blue Ridge St",
+      "town": "Stuart",
+      "description": "Bring your current artwork and supplies and work alongside fellow artists in the library meeting room. All ages.",
+      "link": "https://www.patrickchamber.com/extra.cfm?eventID=13746"
+    },
+    {
+      "id": "off-the-shelf-book-club",
+      "title": "Off the Shelf Book Club",
+      "category": "Arts & Culture",
+      "recurs": {
+        "freq": "monthly",
+        "week": 2,
+        "day": "Thursday",
+        "from": "2026-12-10",
+        "until": "2027-01-14"
+      },
+      "time": "17:00",
+      "venue": "Patrick County Library, 116 W Blue Ridge St",
+      "town": "Stuart",
+      "description": "Second-Thursday book club reading mostly fantasy, horror/thriller, and science fiction. Ages 18+, no registration.",
+      "link": "https://www.patrickchamber.com/extra.cfm?eventID=13839"
+    },
+    {
+      "id": "crafty-chapter-club-2026-12-12",
+      "title": "Crafty Chapter Club",
+      "category": "Arts & Culture",
+      "date": "2026-12-12",
+      "time": "11:00",
+      "endTime": "12:30",
+      "venue": "Patrick County Library, 116 W Blue Ridge St",
+      "town": "Stuart",
+      "description": "Bookish crafts at the library, with book bedazzling and a new activity each meeting.",
+      "link": "https://www.patrickchamber.com/extra.cfm?eventID=13838"
+    },
+    {
+      "id": "storytime-merry-hoofmas-2026-12-15",
+      "title": "Storytime: Merry Hoof-mas",
+      "category": "Family",
+      "date": "2026-12-15",
+      "time": "10:30",
+      "venue": "Patrick County Library, 116 W Blue Ridge St",
+      "town": "Stuart",
+      "description": "Holiday storytime for ages 0-5, then make \"horn-aments\" for the Christmas tree.",
+      "link": "https://www.patrickchamber.com/extra.cfm?eventID=13735"
+    },
+    {
+      "id": "trivia-night-2026-12-17",
+      "title": "Trivia Night: Santa vs. The Grinch",
+      "category": "Community",
+      "date": "2026-12-17",
+      "time": "17:30",
+      "venue": "Patrick County Library, 116 W Blue Ridge St",
+      "town": "Stuart",
+      "description": "Holiday-themed trivia at the library - note the new 5:30 PM start. Ages 10+.",
+      "link": "https://www.patrickchamber.com/extra.cfm?eventID=13835"
+    },
+    {
+      "id": "christmas-craft-day-2026-12-21",
+      "title": "Christmas Craft Day",
+      "category": "Holiday",
+      "date": "2026-12-21",
+      "time": "11:00",
+      "endTime": "15:00",
+      "venue": "Patrick County Library, 116 W Blue Ridge St",
+      "town": "Stuart",
+      "description": "The library's second annual drop-in Christmas Craft Day - free crafts for ages 6-96, plus from-scratch hot cocoa and cookies.",
+      "link": "https://www.patrickchamber.com/extra.cfm?eventID=13836"
+    },
+    {
+      "id": "steam-crystal-snowflakes-2026-12-22",
+      "title": "STEAM: Stay Merry and Crystal Bright",
+      "category": "Family",
+      "date": "2026-12-22",
+      "time": "16:00",
+      "venue": "Patrick County Library, 116 W Blue Ridge St",
+      "town": "Stuart",
+      "description": "Hands-on STEAM activity at the library for ages 8-16. Registration required: 276-694-3352.",
+      "link": "https://www.patrickchamber.com/extra.cfm?eventID=13834"
+    },
+    {
+      "id": "library-walking-club-wednesdays",
+      "title": "Library Walking Club",
+      "category": "Outdoors",
+      "recurs": {
+        "dates": [
+          "2026-12-09",
+          "2026-12-16"
+        ]
+      },
+      "time": "09:00",
+      "venue": "Patrick County Library, 116 W Blue Ridge St",
+      "town": "Stuart",
+      "description": "Wednesday-morning walking club with the Patrick County Library. Free.",
+      "link": "https://www.patrickchamber.com/extra.cfm?eventID=13841"
     }
   ]
 }
