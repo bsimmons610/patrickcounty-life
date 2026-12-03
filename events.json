@@ -446,6 +446,17 @@
       "link": "https://stuartva.org/town-council-meetings/"
     },
     {
+      "id": "stuart-council-2027-01-20",
+      "title": "Stuart Town Council Meeting",
+      "category": "Community",
+      "date": "2027-01-20",
+      "time": "18:00",
+      "venue": "Stuart Town Office, 100 Patrick Ave",
+      "town": "Stuart",
+      "description": "Regular monthly meeting of the Stuart Town Council. Open to the public — contact the town office to be placed on the agenda.",
+      "link": "https://stuartva.org/town-council-meetings/"
+    },
+    {
       "id": "senior-citizens-2026-07-09",
       "title": "Senior Citizens Group Gathering",
       "category": "Community",
@@ -567,7 +578,7 @@
         "week": 3,
         "day": "Friday",
         "from": "2026-07-08",
-        "until": "2026-12-31"
+        "until": "2027-01-31"
       },
       "time": "18:00",
       "venue": "American Legion Post 105, 553 American Legion Rd",
@@ -583,7 +594,7 @@
         "week": 4,
         "day": "Tuesday",
         "from": "2026-07-08",
-        "until": "2026-12-31"
+        "until": "2027-01-31"
       },
       "time": "18:00",
       "venue": "VFW Post 7800, 939 VFW Rd",
@@ -599,7 +610,7 @@
         "week": 1,
         "day": "Tuesday",
         "from": "2026-07-08",
-        "until": "2026-12-31"
+        "until": "2027-01-31"
       },
       "time": "18:00",
       "venue": "American Legion Post 105, 553 American Legion Rd",
@@ -615,7 +626,7 @@
         "week": 1,
         "day": "Sunday",
         "from": "2026-07-08",
-        "until": "2026-12-31"
+        "until": "2027-01-31"
       },
       "time": "12:10",
       "venue": "Salem Church, Salem Church Rd",
@@ -631,7 +642,7 @@
         "week": 2,
         "day": "Thursday",
         "from": "2026-07-08",
-        "until": "2026-12-31"
+        "until": "2027-01-31"
       },
       "time": "18:30",
       "venue": "Patrick Springs Park",
@@ -647,7 +658,7 @@
         "week": 3,
         "day": "Tuesday",
         "from": "2026-07-08",
-        "until": "2026-12-31"
+        "until": "2027-01-31"
       },
       "time": "12:00",
       "venue": "Vesta Community Center",
@@ -663,7 +674,7 @@
         "week": 1,
         "day": "Monday",
         "from": "2026-07-08",
-        "until": "2026-12-31"
+        "until": "2027-01-31"
       },
       "time": "18:00",
       "venue": "109 Buena Vista",
@@ -679,7 +690,7 @@
         "week": 4,
         "day": "Wednesday",
         "from": "2026-07-08",
-        "until": "2026-12-31"
+        "until": "2027-01-31"
       },
       "time": "17:00",
       "venue": "Raven Rock Wesleyan Church, 1912 Raven Rock Rd",
@@ -695,7 +706,7 @@
         "week": "last",
         "day": "Tuesday",
         "from": "2026-07-08",
-        "until": "2026-12-31"
+        "until": "2027-01-31"
       },
       "time": "18:30",
       "endTime": "21:00",
@@ -1251,7 +1262,7 @@
         "week": 1,
         "day": "Thursday",
         "from": "2026-08-06",
-        "until": "2026-12-31"
+        "until": "2027-01-31"
       }
     },
     {
@@ -1459,7 +1470,7 @@
         "week": 4,
         "day": "Saturday",
         "from": "2026-07-25",
-        "until": "2026-12-26"
+        "until": "2027-01-31"
       },
       "time": "10:00",
       "endTime": "11:00",
@@ -2731,6 +2742,17 @@
       "link": "https://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_12102026-513"
     },
     {
+      "id": "eda-2027-01-14",
+      "title": "Economic Development Authority Meeting",
+      "category": "Community",
+      "date": "2027-01-14",
+      "time": "18:00",
+      "venue": "Veterans Memorial Administration Building, 106 Rucker St (2nd floor conference room)",
+      "town": "Stuart",
+      "description": "Monthly meeting of the Patrick County Economic Development Authority, with a public comment period. Open to the public.",
+      "link": "https://www.co.patrick.va.us/Calendar.aspx"
+    },
+    {
       "id": "tourism-council-2026-12-10",
       "title": "Tourism Advisory Council Meeting",
       "category": "Community",
@@ -2935,12 +2957,18 @@
       "id": "mobile-food-pantry-meadows-of-dan-2026-12-26",
       "title": "Mobile Food Pantry (Meadows of Dan)",
       "category": "Community",
-      "date": "2026-12-26",
+      "recurs": {
+        "freq": "monthly",
+        "week": 4,
+        "day": "Saturday",
+        "from": "2026-12-26",
+        "until": "2027-01-31"
+      },
       "time": "12:45",
       "endTime": "13:30",
       "venue": "Meadows of Dan Baptist Church, 2511 Jeb Stuart Hwy",
       "town": "Meadows of Dan",
-      "description": "The Disaster Relief Food Ministry's second mobile pantry stop of the day, after Ararat.",
+      "description": "The Disaster Relief Food Ministry's second mobile pantry stop of the day, after Ararat - fourth Saturday of the month.",
       "link": "https://www.patrickchamber.com/extra.cfm?eventID=13104"
     },
     {
