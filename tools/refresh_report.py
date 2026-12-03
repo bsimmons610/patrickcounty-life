@@ -6,9 +6,11 @@ Checks the two machine-readable sources:
   - Visit Patrick County tourism feed (ImGoing)
   - Reynolds Homestead calendar (VT calendar widget)
 
-Reports feed events with no counterpart on the site (NEW) and site
-entries sourced from a feed whose dates no longer line up (CHANGED).
-Purely read-only: prints a report, changes nothing.
+Reports feed events with no counterpart on the site (NEW), site
+entries sourced from a feed whose dates no longer line up (CHANGED),
+and weekly/monthly series on the site that end within 30 days
+(ENDING SOON). Purely read-only: prints a report, changes nothing.
+See tools/SWEEP.md for the full weekly procedure.
 """
 import json
 import re
@@ -18,6 +20,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 NY = ZoneInfo('America/New_York')
+ENDING_SOON_DAYS = 30
 ROOT = Path(__file__).resolve().parent.parent
 
 IMGOING = ('https://api.imgoingcalendar.com/api/visitors/PatrickCoVA/events'
@@ -159,7 +162,18 @@ def main():
                 print(f'  CHANGED: {name!r} feed has dates not on site: {", ".join(missing[:6])} (site id {ids})')
         print()
 
-    print('Done. NEW = consider adding; CHANGED = verify with the organizer.')
+    # Weekly/monthly series whose end date is coming up: extend them if the
+    # group still meets, so the calendar doesn't go quiet when they lapse.
+    soon = (datetime.now(NY) + timedelta(days=ENDING_SOON_DAYS)).strftime('%Y-%m-%d')
+    ending = sorted((e['recurs']['until'], e['id'], e['title']) for e in site
+                    if 'until' in e.get('recurs', {}) and today <= e['recurs']['until'] <= soon)
+    print(f'=== Series ending in the next {ENDING_SOON_DAYS} days ===')
+    for until, sid, title in ending:
+        print(f'  ENDING SOON: {title!r} last date {until} (site id {sid})')
+    print()
+
+    print('Done. NEW = consider adding; CHANGED = verify with the organizer;'
+          ' ENDING SOON = extend if the group still meets.')
 
 
 if __name__ == '__main__':
