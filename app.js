@@ -326,10 +326,13 @@
     state.occurrences.forEach(function (o) {
       if (o.endDate < t || o.date > limit || seen[o.ev.id] || out.length >= 20) return;
       seen[o.ev.id] = 1;
+      var canceled = /^CANCELED:\s*/i.test(o.ev.title);
       out.push({
         "@context": "https://schema.org",
         "@type": "Event",
-        "name": o.ev.title,
+        "name": o.ev.title.replace(/^CANCELED:\s*/i, ""),
+        "eventStatus": canceled ? "https://schema.org/EventCancelled" : "https://schema.org/EventScheduled",
+        "url": "https://patrickcounty.life/#" + o.ev.id,
         "startDate": toISO(o.date) + (o.ev.time ? "T" + o.ev.time + ":00" : ""),
         "endDate": toISO(o.endDate) + (o.ev.endTime ? "T" + o.ev.endTime + ":00" : ""),
         "description": o.ev.description || "",

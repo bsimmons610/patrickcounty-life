@@ -11,6 +11,9 @@ A community event calendar for Patrick County, Virginia. Pure static site — no
 | `app.js` / `styles.css` | Calendar logic and styling |
 | `advertise.html` | Sponsorship sales page (edit the pricing tiers to taste) |
 | `admin.html` | Private helper: fill a form, copy the JSON, paste into `events.json` |
+| `og-image.png`, `favicon.*`, `apple-touch-icon.png` | Link-preview image (Facebook, texts) and site icons |
+| `robots.txt`, `sitemap.xml` | Point search engines at the pages |
+| `tools/` | Feed drift report and the weekly sweep runbook (`SWEEP.md`) — not published |
 
 ## ⚠️ Before launch
 
@@ -61,7 +64,7 @@ Realistic expectations for a rural county site: traffic will likely be hundreds 
 
 ## Keeping it fresh (the real work)
 
-A stale calendar kills the site. A sustainable routine:
+A stale calendar kills the site. A scheduled Claude Code session now runs the sweep every Wednesday morning following `tools/SWEEP.md`, pushes its changes to a branch, and sends a summary for review before anything is merged into `main`. A sustainable routine around it:
 - **30 minutes weekly**: sweep the county's Facebook pages/groups, Chamber newsletter, Reynolds Homestead calendar, Fairy Stone park programs, school athletics, church signs. Add what you find via `admin.html`.
 - The **Submit an Event** links email you event details in a ready-to-paste format — free listings mean organizers do some of the work for you.
 - Later upgrades if it takes off: a real submission form (Tally.so free tier → email), a weekly email newsletter (Buttondown), or automated scraping of organizer Facebook pages.
