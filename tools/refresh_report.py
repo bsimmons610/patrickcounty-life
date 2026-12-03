@@ -141,12 +141,16 @@ def main():
             if not matches:
                 print(f'  NEW: {name!r} on {", ".join(future[:6])}{" ..." if len(future) > 6 else ""} {link[:60]}')
                 continue
-            e = matches[0]
-            sd = site_dates(e)
-            if sd is not None:
-                missing = [d for d in future if d not in sd]
-                if missing:
-                    print(f'  CHANGED: {name!r} feed has dates not on site: {", ".join(missing[:6])} (site id {e["id"]})')
+            # A program can be split across several entries (e.g. one per
+            # start time), so check the feed dates against all of them.
+            all_dates = [site_dates(e) for e in matches]
+            if None in all_dates:
+                continue  # weekly/monthly rule: skip date comparison
+            sd = set().union(*all_dates)
+            missing = [d for d in future if d not in sd]
+            if missing:
+                ids = ', '.join(e['id'] for e in matches)
+                print(f'  CHANGED: {name!r} feed has dates not on site: {", ".join(missing[:6])} (site id {ids})')
         print()
 
     print('Done. NEW = consider adding; CHANGED = verify with the organizer.')
