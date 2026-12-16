@@ -884,7 +884,7 @@
         "freq": "weekly",
         "day": "Tuesday",
         "from": "2026-07-14",
-        "until": "2026-12-29"
+        "until": "2027-01-26"
       },
       "time": "09:00",
       "endTime": "11:00",
@@ -2916,7 +2916,7 @@
         "week": 3,
         "day": "Saturday",
         "from": "2026-12-19",
-        "until": "2027-01-16"
+        "until": "2027-02-20"
       },
       "time": "18:00",
       "venue": "Ararat Ruritan Club, 4711 Ararat Hwy",
@@ -2933,7 +2933,7 @@
         "week": 3,
         "day": "Friday",
         "from": "2026-12-18",
-        "until": "2027-01-15"
+        "until": "2027-02-19"
       },
       "time": "18:00",
       "endTime": "22:00",
@@ -3035,7 +3035,7 @@
         "week": 2,
         "day": "Thursday",
         "from": "2026-12-10",
-        "until": "2027-01-14"
+        "until": "2027-02-11"
       },
       "time": "17:00",
       "venue": "Patrick County Library, 116 W Blue Ridge St",
@@ -3115,6 +3115,105 @@
       "town": "Stuart",
       "description": "Wednesday-morning walking club with the Patrick County Library. Free.",
       "link": "https://www.patrickchamber.com/extra.cfm?eventID=13841"
+    },
+    {
+      "id": "mayberry-candlelight-2026-12-24",
+      "title": "Christmas Eve Candlelight Service at Mayberry Presbyterian Church",
+      "category": "Holiday",
+      "date": "2026-12-24",
+      "time": "18:00",
+      "venue": "Mayberry Presbyterian Church, 1127 Mayberry Church Rd",
+      "town": "Meadows of Dan",
+      "description": "Traditional Christmas Eve candlelight service filled with carols of the season, prayers, scripture, and a short sermon.",
+      "link": "https://www.patrickchamber.com/extra.cfm?eventID=13863"
+    },
+    {
+      "id": "school-board-2027-01-19",
+      "title": "Patrick County School Board Meeting",
+      "category": "Community",
+      "date": "2027-01-19",
+      "time": "17:30",
+      "venue": "School Board Office, 132 N Main St",
+      "town": "Stuart",
+      "description": "Regular meeting of the Patrick County School Board - note the Tuesday date. Open to the public.",
+      "link": "https://www.patrick.k12.va.us/division_information/patrick_county_school_board/2027_meeting_calendar"
+    },
+    {
+      "id": "psa-2027-01-26",
+      "title": "Public Service Authority Quarterly Business Meeting",
+      "category": "Community",
+      "date": "2027-01-26",
+      "time": "18:00",
+      "venue": "Veterans Memorial Building, 106 Rucker St (3rd floor)",
+      "town": "Stuart",
+      "description": "Quarterly business meeting of the Patrick County Public Service Authority. Open to the public.",
+      "link": "https://www.co.patrick.va.us/calendar.aspx?EID=948"
+    },
+    {
+      "id": "cougars-bb-2027-01-12-martinsville",
+      "title": "Cougars Basketball vs. Martinsville",
+      "category": "Sports",
+      "date": "2027-01-12",
+      "time": "18:30",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Region doubleheader against Martinsville: girls at 6:30 PM, boys at 8 PM. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/basketball/girls/schedule/"
+    },
+    {
+      "id": "cougars-bbb-2027-01-15-glenvar",
+      "title": "Cougars Boys Basketball vs. Glenvar",
+      "category": "Sports",
+      "date": "2027-01-15",
+      "time": "19:00",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "The Cougars host Glenvar. Region matchup. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/basketball/schedule/"
+    },
+    {
+      "id": "cougars-gbb-2027-01-21-magna-vista",
+      "title": "Cougars Girls Basketball vs. Magna Vista",
+      "category": "Sports",
+      "date": "2027-01-21",
+      "time": "19:00",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "The Lady Cougars host Magna Vista. Non-region. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/basketball/girls/schedule/"
+    },
+    {
+      "id": "cougars-bbb-2027-01-22-staunton-river",
+      "title": "Cougars Boys Basketball vs. Staunton River",
+      "category": "Sports",
+      "date": "2027-01-22",
+      "time": "19:00",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "The Cougars host Staunton River. Non-region. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/basketball/schedule/"
+    },
+    {
+      "id": "cougars-bbb-2027-01-25-chatham",
+      "title": "Cougars Boys Basketball vs. Chatham",
+      "category": "Sports",
+      "date": "2027-01-25",
+      "time": "19:00",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "The Cougars host Chatham. Non-region. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/basketball/schedule/"
+    },
+    {
+      "id": "cougars-bb-2027-01-29-floyd-county",
+      "title": "Cougars Basketball vs. Floyd County",
+      "category": "Sports",
+      "date": "2027-01-29",
+      "time": "19:00",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Region games against Floyd County: MaxPreps lists the boys at 7 PM and the girls at 7:15 PM. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/basketball/schedule/"
     }
   ]
 }
