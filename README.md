@@ -9,7 +9,7 @@ A community event calendar for Patrick County, Virginia. Pure static site — no
 | `index.html` | The calendar (list + month views, search, category filters) |
 | `events.json` | **All event data lives here** — edit this to update the site |
 | `app.js` / `styles.css` | Calendar logic and styling |
-| `advertise.html` | Sponsorship sales page (edit the pricing tiers to taste) |
+| `advertise.html` | Sponsorship sales page — **on hold, not published** (listed in `.assetsignore`) |
 | `admin.html` | Private helper: fill a form, copy the JSON, paste into `events.json` |
 | `og-image.png`, `favicon.*`, `apple-touch-icon.png` | Link-preview image (Facebook, texts) and site icons |
 | `robots.txt`, `sitemap.xml` | Point search engines at the pages |
@@ -43,6 +43,8 @@ Weekly repeating events (farmers market, etc.) use the `recurs` field — check 
 Alternative: Netlify drag-and-drop (no GitHub needed — drag this folder onto app.netlify.com), then add the custom domain the same way.
 
 ## Making money
+
+**On hold (December 2026):** advertising is off the site for now. The Advertise links and the sidebar sponsor boxes were removed from `index.html`, and `advertise.html` is kept here but not published. To bring it back: take `advertise.html` out of `.assetsignore`, restore the sponsor panel and links in `index.html` from git history, and add the page back to `sitemap.xml`.
 
 Realistic expectations for a rural county site: traffic will likely be hundreds to a few thousand visits/month at first. That's worth almost nothing to Google AdSense (~$2–10 per thousand pageviews → maybe $5–30/month) but it is worth real money to **local businesses**, because the audience is exactly their customers.
 

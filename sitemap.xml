@@ -4,8 +4,4 @@
     <loc>https://patrickcounty.life/</loc>
     <changefreq>weekly</changefreq>
   </url>
-  <url>
-    <loc>https://patrickcounty.life/advertise.html</loc>
-    <changefreq>monthly</changefreq>
-  </url>
 </urlset>
