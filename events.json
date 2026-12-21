@@ -560,7 +560,7 @@
         "freq": "weekly",
         "day": "Friday",
         "from": "2026-07-10",
-        "until": "2027-01-29"
+        "until": "2027-02-26"
       },
       "time": "18:30",
       "endTime": "21:00",
@@ -578,7 +578,7 @@
         "week": 3,
         "day": "Friday",
         "from": "2026-07-08",
-        "until": "2027-01-31"
+        "until": "2027-02-28"
       },
       "time": "18:00",
       "venue": "American Legion Post 105, 553 American Legion Rd",
@@ -594,7 +594,7 @@
         "week": 4,
         "day": "Tuesday",
         "from": "2026-07-08",
-        "until": "2027-01-31"
+        "until": "2027-02-28"
       },
       "time": "18:00",
       "venue": "VFW Post 7800, 939 VFW Rd",
@@ -610,7 +610,7 @@
         "week": 1,
         "day": "Tuesday",
         "from": "2026-07-08",
-        "until": "2027-01-31"
+        "until": "2027-02-28"
       },
       "time": "18:00",
       "venue": "American Legion Post 105, 553 American Legion Rd",
@@ -626,7 +626,7 @@
         "week": 1,
         "day": "Sunday",
         "from": "2026-07-08",
-        "until": "2027-01-31"
+        "until": "2027-02-28"
       },
       "time": "12:10",
       "venue": "Salem Church, Salem Church Rd",
@@ -642,7 +642,7 @@
         "week": 2,
         "day": "Thursday",
         "from": "2026-07-08",
-        "until": "2027-01-31"
+        "until": "2027-02-28"
       },
       "time": "18:30",
       "venue": "Patrick Springs Park",
@@ -658,7 +658,7 @@
         "week": 3,
         "day": "Tuesday",
         "from": "2026-07-08",
-        "until": "2027-01-31"
+        "until": "2027-02-28"
       },
       "time": "12:00",
       "venue": "Vesta Community Center",
@@ -674,7 +674,7 @@
         "week": 1,
         "day": "Monday",
         "from": "2026-07-08",
-        "until": "2027-01-31"
+        "until": "2027-02-28"
       },
       "time": "18:00",
       "venue": "109 Buena Vista",
@@ -690,7 +690,7 @@
         "week": 4,
         "day": "Wednesday",
         "from": "2026-07-08",
-        "until": "2027-01-31"
+        "until": "2027-02-28"
       },
       "time": "17:00",
       "venue": "Raven Rock Wesleyan Church, 1912 Raven Rock Rd",
@@ -706,7 +706,7 @@
         "week": "last",
         "day": "Tuesday",
         "from": "2026-07-08",
-        "until": "2027-01-31"
+        "until": "2027-02-28"
       },
       "time": "18:30",
       "endTime": "21:00",
@@ -1470,7 +1470,7 @@
         "week": 4,
         "day": "Saturday",
         "from": "2026-07-25",
-        "until": "2027-01-31"
+        "until": "2027-02-28"
       },
       "time": "10:00",
       "endTime": "11:00",
@@ -2627,7 +2627,16 @@
           "2026-12-13",
           "2026-12-18",
           "2026-12-19",
-          "2026-12-20"
+          "2026-12-20",
+          "2027-01-03",
+          "2027-01-07",
+          "2027-01-08",
+          "2027-01-10",
+          "2027-01-15",
+          "2027-01-17",
+          "2027-01-24",
+          "2027-01-29",
+          "2027-01-31"
         ]
       },
       "time": "15:00",
@@ -2635,7 +2644,7 @@
       "venue": "Fairy Stone State Park",
       "town": "Stuart",
       "description": "The story of the boom town now under Fairy Stone Lake, followed by an optional two-mile guided hike (steep in parts) on the Iron Mine and Upper Stuart's Knob trails. Shelter #4. Standard park parking fee applies; no registration.",
-      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-11-08-16-43-57-100064-1cr"
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-15-21-48-708311-v5w"
     },
     {
       "id": "stuarts-knob-hike",
@@ -2697,7 +2706,11 @@
       "recurs": {
         "dates": [
           "2026-12-18",
-          "2026-12-20"
+          "2026-12-20",
+          "2027-01-07",
+          "2027-01-15",
+          "2027-01-17",
+          "2027-01-21"
         ]
       },
       "time": "14:00",
@@ -2705,7 +2718,7 @@
       "venue": "Fairy Stone State Park",
       "town": "Stuart",
       "description": "Coyotes aren't native to Virginia - a ranger explains their habits and how they got here. Shelter #4. Standard park parking fee applies; no registration.",
-      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-11-08-16-54-55-097049-psk"
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-15-27-22-204018-1ma"
     },
     {
       "id": "first-day-hike-fairy-stone-2027",
@@ -2962,7 +2975,7 @@
         "week": 4,
         "day": "Saturday",
         "from": "2026-12-26",
-        "until": "2027-01-31"
+        "until": "2027-02-28"
       },
       "time": "12:45",
       "endTime": "13:30",
@@ -2989,7 +3002,10 @@
       "recurs": {
         "dates": [
           "2026-12-04",
-          "2026-12-18"
+          "2026-12-18",
+          "2027-01-15",
+          "2027-02-05",
+          "2027-02-19"
         ]
       },
       "time": "11:00",
@@ -3214,6 +3230,490 @@
       "town": "Stuart",
       "description": "Region games against Floyd County: MaxPreps lists the boys at 7 PM and the girls at 7:15 PM. Schedules can change - confirm via PCHS athletics.",
       "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/basketball/schedule/"
+    },
+    {
+      "id": "whiskey-run-hike-2027-01",
+      "title": "Whiskey Run Guided Hike",
+      "category": "Outdoors",
+      "recurs": {
+        "dates": [
+          "2027-01-02",
+          "2027-01-10",
+          "2027-01-24",
+          "2027-01-30"
+        ]
+      },
+      "time": "09:00",
+      "endTime": "11:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "A ranger tells how Fayerdale residents turned from iron mining to moonshining on Stuart's Knob. The 1.5-mile trail has slippery slopes - wear sturdy shoes and clothes you don't mind getting dirty. Meets at Stuart's Knob Trailhead. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-14-45-03-975470-ho7"
+    },
+    {
+      "id": "lakeshore-trail-hike-2027-01",
+      "title": "Lakeshore Trail Guided Hike",
+      "category": "Outdoors",
+      "recurs": {
+        "dates": [
+          "2027-01-07",
+          "2027-01-28"
+        ]
+      },
+      "time": "09:00",
+      "endTime": "11:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "Ranger-led hike on the Lakeshore Trail with stories of the park's history along the way. About a mile over steep, uneven terrain. Meets at the Amphitheater Trailhead. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-15-24-28-979717-2i9"
+    },
+    {
+      "id": "stuarts-knob-hike-2027-01",
+      "title": "Stuart's Knob Trail Guided Hike",
+      "category": "Outdoors",
+      "recurs": {
+        "dates": [
+          "2027-01-08",
+          "2027-01-16",
+          "2027-01-21",
+          "2027-01-29"
+        ]
+      },
+      "time": "09:00",
+      "endTime": "12:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "1.5-mile ranger hike from the Iron Mine Trail past an old iron mine to overlooks of Fairy Stone Lake and Bull Mountain; steep in places. Meets at Stuart's Knob Trailhead. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-15-32-38-642417-g4f"
+    },
+    {
+      "id": "goblintown-iron-mine-hike-2027-01-14",
+      "title": "Goblintown Iron Mine Hike",
+      "category": "Outdoors",
+      "date": "2027-01-14",
+      "time": "10:00",
+      "endTime": "12:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "One-mile moderate ranger hike along a finger of Fairy Stone Lake to an abandoned iron mine, with the history of both. Wear sturdy footwear and bring water. Meets at the Visitor Center. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-15-48-27-103571-n9f"
+    },
+    {
+      "id": "oak-hickory-hike-2027-01-15",
+      "title": "Oak Hickory Trail Guided Hike",
+      "category": "Outdoors",
+      "date": "2027-01-15",
+      "time": "09:00",
+      "endTime": "11:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "One-mile moderate ranger hike on the Oak Hickory Trail. Meets at Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-15-54-17-082148-g7s"
+    },
+    {
+      "id": "little-mountain-falls-hike-2027-01-22",
+      "title": "Little Mountain Falls Hike",
+      "category": "Outdoors",
+      "date": "2027-01-22",
+      "time": "09:00",
+      "endTime": "12:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "Three-mile round-trip ranger hike to the waterfall. The trail crosses streams, so wear footwear you don't mind getting wet. Meets at the Amphitheater Trailhead. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-15-57-15-742182-hyb"
+    },
+    {
+      "id": "fairy-stone-hunt-2027-01",
+      "title": "Fairy Stone Hunt",
+      "category": "Family",
+      "recurs": {
+        "dates": [
+          "2027-01-02",
+          "2027-01-09",
+          "2027-01-16",
+          "2027-01-23",
+          "2027-01-30"
+        ]
+      },
+      "time": "12:00",
+      "endTime": "14:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "Hear the legend of the park's cross-shaped stones, then drive your own vehicle to the hunt site to search for one. Surface finds may be taken home; no digging with tools. Starts at Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-15-45-46-273331-7jz"
+    },
+    {
+      "id": "opossum-fairy-stone-2027-01",
+      "title": "Opossum: The Marvelous Marsupial",
+      "category": "Family",
+      "recurs": {
+        "dates": [
+          "2027-01-02",
+          "2027-01-08",
+          "2027-01-28"
+        ]
+      },
+      "time": "14:00",
+      "endTime": "15:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "Opossums roamed the earth with the dinosaurs - a ranger shares more little-known facts and how they benefit people. Shelter #3. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-14-50-35-199947-mh6"
+    },
+    {
+      "id": "raccoon-fairy-stone-2027-01",
+      "title": "Raccoon: Fairy Stone's Little Bandit",
+      "category": "Family",
+      "recurs": {
+        "dates": [
+          "2027-01-03",
+          "2027-01-31"
+        ]
+      },
+      "time": "14:00",
+      "endTime": "15:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "A family-friendly look at raccoons - their clever behavior, adaptations and role in the forest. Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-15-15-34-872137-le9"
+    },
+    {
+      "id": "raccoon-fairy-stone-2027-01-22",
+      "title": "Raccoon: Fairy Stone's Little Bandit",
+      "category": "Family",
+      "date": "2027-01-22",
+      "time": "15:00",
+      "endTime": "16:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "A family-friendly look at raccoons - their clever behavior, adaptations and role in the forest. Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-15-15-34-872137-le9"
+    },
+    {
+      "id": "magic-tricks-trees-2027-01",
+      "title": "Magic Tricks and Trees",
+      "category": "Family",
+      "recurs": {
+        "dates": [
+          "2027-01-16",
+          "2027-01-30"
+        ]
+      },
+      "time": "14:00",
+      "endTime": "15:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "A ranger uses magic tricks to show how trees heal, grow strong and supply everyday products, and how invasive species affect native trees. Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-15-38-59-427977-91k"
+    },
+    {
+      "id": "magic-tricks-trees-2027-01-3pm",
+      "title": "Magic Tricks and Trees",
+      "category": "Family",
+      "recurs": {
+        "dates": [
+          "2027-01-09",
+          "2027-01-23"
+        ]
+      },
+      "time": "15:00",
+      "endTime": "16:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "A ranger uses magic tricks to show how trees heal, grow strong and supply everyday products, and how invasive species affect native trees. Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-15-38-59-427977-91k"
+    },
+    {
+      "id": "whitetail-deer-2027-01",
+      "title": "Mysteries of the Whitetail Deer",
+      "category": "Family",
+      "recurs": {
+        "dates": [
+          "2027-01-10",
+          "2027-01-24"
+        ]
+      },
+      "time": "14:00",
+      "endTime": "15:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "How fawns hide from predators and how the white-tailed deer came back from the brink - with a real antler to handle. Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-15-42-31-247767-tdj"
+    },
+    {
+      "id": "whitetail-deer-2027-01-21",
+      "title": "Mysteries of the Whitetail Deer",
+      "category": "Family",
+      "date": "2027-01-21",
+      "time": "15:00",
+      "endTime": "16:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "How fawns hide from predators and how the white-tailed deer came back from the brink - with a real antler to handle. Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-15-42-31-247767-tdj"
+    },
+    {
+      "id": "beavers-fairy-stone-2027-01-14",
+      "title": "Beavers: Nature's Engineers",
+      "category": "Family",
+      "date": "2027-01-14",
+      "time": "15:00",
+      "endTime": "16:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "How beavers reshape the land, with a beaver skull, pelt and wood cuttings on display. Every child who attends gets a small gift. Visitor Center. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-15-52-59-286202-tcu"
+    },
+    {
+      "id": "beavers-fairy-stone-2027-01-22",
+      "title": "Beavers: Nature's Engineers",
+      "category": "Family",
+      "date": "2027-01-22",
+      "time": "14:00",
+      "endTime": "15:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "How beavers reshape the land, with a beaver skull, pelt and wood cuttings on display. Every child who attends gets a small gift. Visitor Center. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-15-52-59-286202-tcu"
+    },
+    {
+      "id": "moonshine-murders-2027-01",
+      "title": "Moonshine Murders",
+      "category": "Arts & Culture",
+      "recurs": {
+        "dates": [
+          "2027-01-02",
+          "2027-01-16",
+          "2027-01-30"
+        ]
+      },
+      "time": "15:00",
+      "endTime": "16:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "The feuds and killings over moonshine that rocked Fayerdale in the 1920s and '30s. Recommended for ages 15 and up. Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-14-55-53-058030-y2v"
+    },
+    {
+      "id": "moonshine-murders-2027-01-2pm",
+      "title": "Moonshine Murders",
+      "category": "Arts & Culture",
+      "recurs": {
+        "dates": [
+          "2027-01-09",
+          "2027-01-23"
+        ]
+      },
+      "time": "14:00",
+      "endTime": "15:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "The feuds and killings over moonshine that rocked Fayerdale in the 1920s and '30s. Recommended for ages 15 and up. Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-14-55-53-058030-y2v"
+    },
+    {
+      "id": "black-bears-fairy-stone-2027-01-28",
+      "title": "Living with Black Bears",
+      "category": "Family",
+      "date": "2027-01-28",
+      "time": "15:00",
+      "endTime": "16:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "The \"bear facts\" about the park's black bears - their habits and how to avoid conflicts. Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-16-01-23-350834-h38"
+    },
+    {
+      "id": "black-bears-fairy-stone-2027-01-29",
+      "title": "Living with Black Bears",
+      "category": "Family",
+      "date": "2027-01-29",
+      "time": "14:00",
+      "endTime": "15:00",
+      "venue": "Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "The \"bear facts\" about the park's black bears - their habits and how to avoid conflicts. Shelter #4. Standard park parking fee applies; no registration.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-07-16-01-23-350834-h38"
+    },
+    {
+      "id": "friends-fairy-stone-meeting-2027-02-07",
+      "title": "Friends of Fairy Stone Meeting",
+      "category": "Community",
+      "date": "2027-02-07",
+      "time": "14:00",
+      "endTime": "15:00",
+      "venue": "Fayerdale Hall, Fairy Stone State Park",
+      "town": "Stuart",
+      "description": "Monthly meeting of the park's nonprofit friends group - ranger updates and event planning. New members welcome; no parking fee. FairyStoneFriends@gmail.com.",
+      "link": "https://www.dcr.virginia.gov/state-parks/event?id=2026-11-01-11-00-05-250063-5xt"
+    },
+    {
+      "id": "town-eval-committee-2027-01-05",
+      "title": "Town Evaluation Committee: Engineering RFQs",
+      "category": "Community",
+      "date": "2027-01-05",
+      "time": "10:00",
+      "venue": "Stuart Town Office, 100 Patrick Ave",
+      "town": "Stuart",
+      "description": "Public meeting of the Town of Stuart's evaluation committee for the Town's Requests for Qualifications for professional engineering services.",
+      "link": "https://stuartva.org/event/public-meeting-evaluation-committee-engineering-rfqs-2/"
+    },
+    {
+      "id": "no-school-mlk-2027-01-18",
+      "title": "No School: Martin Luther King Jr. Day",
+      "category": "Family",
+      "date": "2027-01-18",
+      "venue": "Patrick County Public Schools",
+      "town": "Countywide",
+      "description": "Patrick County Public Schools are closed for the Martin Luther King Jr. holiday.",
+      "link": "https://www.patrick.k12.va.us/"
+    },
+    {
+      "id": "eda-2027-02-11",
+      "title": "Economic Development Authority Meeting",
+      "category": "Community",
+      "date": "2027-02-11",
+      "time": "18:00",
+      "venue": "Veterans Memorial Administration Building, 106 Rucker St (2nd floor conference room)",
+      "town": "Stuart",
+      "description": "Monthly meeting of the Patrick County Economic Development Authority, with a public comment period. Open to the public.",
+      "link": "https://www.co.patrick.va.us/Calendar.aspx"
+    },
+    {
+      "id": "stuart-council-2027-02-17",
+      "title": "Stuart Town Council Meeting",
+      "category": "Community",
+      "date": "2027-02-17",
+      "time": "18:00",
+      "venue": "Stuart Town Office, 100 Patrick Ave",
+      "town": "Stuart",
+      "description": "Regular monthly meeting of the Stuart Town Council. Open to the public — contact the town office to be placed on the agenda.",
+      "link": "https://stuartva.org/town-council-meetings/"
+    },
+    {
+      "id": "school-board-2027-02-18",
+      "title": "School Board Meeting & Budget Public Hearing",
+      "category": "Community",
+      "date": "2027-02-18",
+      "time": "17:30",
+      "venue": "School Board Office, 132 N Main St",
+      "town": "Stuart",
+      "description": "Regular meeting of the Patrick County School Board, including a public hearing on the proposed budget. Open to the public.",
+      "link": "https://www.patrick.k12.va.us/division_information/patrick_county_school_board/2027_meeting_calendar"
+    },
+    {
+      "id": "pickle-ash-nye-dinner-2026-12-31",
+      "title": "New Year's Eve Dinner at Pickle & Ash",
+      "category": "Food & Farm",
+      "date": "2026-12-31",
+      "time": "16:30",
+      "endTime": "19:30",
+      "venue": "Pickle & Ash, 21559 JEB Stuart Hwy",
+      "town": "Stuart",
+      "description": "Three-course New Year's Eve dinner, $78 per guest including a beverage (tax, card fees and gratuity extra). Reservations only; seating from 4:30 to 7:30 PM.",
+      "link": "https://www.patrickchamber.com/extra.cfm?eventID=13870"
+    },
+    {
+      "id": "jw-flea-market-2027",
+      "title": "Memorial Day Weekend Flea Market at JW's Old Country Trading Post",
+      "category": "Community",
+      "date": "2027-05-28",
+      "endDate": "2027-05-31",
+      "time": "07:00",
+      "endTime": "19:00",
+      "venue": "JW's Mountain Honey Old Country Store, 4545 Salem Hwy (Route 8 South)",
+      "town": "Stuart",
+      "description": "Four days of yard sales, flea market finds, crafts, antiques, food vendors and fresh produce, open 7 AM to 7 PM daily. Vendor spaces $20-$30 a day; call Jimmy Willard at 276-229-6272 to reserve.",
+      "link": "https://www.patrickchamber.com/extra.cfm?eventID=13864"
+    },
+    {
+      "id": "strawberry-festival-2027",
+      "title": "Strawberry Festival",
+      "category": "Festivals",
+      "date": "2027-05-15",
+      "venue": "Uptown Stuart",
+      "town": "Stuart",
+      "description": "The Town of Stuart's annual Strawberry Festival in uptown Stuart. Hours and vendor information will be posted closer to the date; questions to the Town Office, (276) 694-3811.",
+      "link": "https://stuartva.org/event/strawberry-festival-2027/",
+      "featured": true
+    },
+    {
+      "id": "beach-music-festival-2027",
+      "title": "Beach Music Festival",
+      "category": "Festivals",
+      "date": "2027-06-10",
+      "endDate": "2027-06-12",
+      "venue": "Wayside Park, 332 Wayside Park Rd",
+      "town": "Stuart",
+      "description": "Three days of beach music at Wayside Park, sponsored by the Rotary Club of Stuart, Patrick County Tourism and Preppy Pirate Outfitters. Camping available on site; lineup at beachfestival.com.",
+      "link": "https://beachfestival.com",
+      "featured": true
+    },
+    {
+      "id": "apple-dumpling-festival-2027",
+      "title": "Apple Dumpling Festival",
+      "category": "Festivals",
+      "date": "2027-10-16",
+      "venue": "Downtown Stuart",
+      "town": "Stuart",
+      "description": "The Town of Stuart's annual fall festival in downtown Stuart. Hours and vendor information will be posted closer to the date; questions to the Town Office, (276) 694-3811.",
+      "link": "https://stuartva.org/event/apple-dumpling-festival-2027/",
+      "featured": true
+    },
+    {
+      "id": "stuart-spooktacular-2027",
+      "title": "Halloween Stuart Spooktacular",
+      "category": "Holiday",
+      "date": "2027-10-31",
+      "time": "17:30",
+      "endTime": "20:00",
+      "venue": "Uptown Stuart",
+      "town": "Stuart",
+      "description": "Free, family-friendly Halloween evening in uptown Stuart, presented by One Family Productions.",
+      "link": "https://stuartva.org/event/halloween-stuart-spooktacular-2027/"
+    },
+    {
+      "id": "grand-illumination-2027-12-03",
+      "title": "Grand Illumination of the Community Christmas Tree",
+      "category": "Holiday",
+      "date": "2027-12-03",
+      "venue": "Patrick County Courthouse, 100 N Main St",
+      "town": "Stuart",
+      "description": "The community Christmas tree lights up at the historic courthouse in uptown Stuart. The time will be posted closer to the date.",
+      "link": "https://stuartva.org/event/grand-illumination-2027/"
+    },
+    {
+      "id": "cougars-gbb-2027-02-02-radford",
+      "title": "Cougars Girls Basketball vs. Radford",
+      "category": "Sports",
+      "date": "2027-02-02",
+      "time": "19:00",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "The Lady Cougars host Radford. Region matchup. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/basketball/girls/schedule/"
+    },
+    {
+      "id": "cougars-gbb-2027-02-09-glenvar",
+      "title": "Cougars Girls Basketball vs. Glenvar",
+      "category": "Sports",
+      "date": "2027-02-09",
+      "time": "19:00",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "The Lady Cougars host Glenvar. Region matchup. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/basketball/girls/schedule/"
+    },
+    {
+      "id": "cougars-bb-2027-02-12-james-river",
+      "title": "Cougars Basketball vs. James River",
+      "category": "Sports",
+      "date": "2027-02-12",
+      "time": "19:45",
+      "venue": "Patrick County High School",
+      "town": "Stuart",
+      "description": "Region games against James River: MaxPreps lists the girls at 7:45 PM and the boys at 9:15 PM. Schedules can change - confirm via PCHS athletics.",
+      "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/basketball/girls/schedule/"
     }
   ]
 }
