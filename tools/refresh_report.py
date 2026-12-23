@@ -78,6 +78,8 @@ ALIASES = {
     '1 year celebration ribbon cutting naan stop': 'naan-stop-anniversary-2026-12-03',
     '2026 grand illumination': 'grand-illumination-2026-12-04',
     'friends fairy stone s new year s eve party': 'friends-fairy-stone-nye-2026',
+    'lakeshore trail hike': 'lakeshore-trail-hike-2027-01',
+    'pop up ornament gift tag workshop': 'ornament-workshop-2026-12-23',
 }
 
 

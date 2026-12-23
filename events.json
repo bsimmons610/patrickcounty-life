@@ -1424,7 +1424,7 @@
         "freq": "weekly",
         "day": "Monday",
         "from": "2026-07-20",
-        "until": "2026-12-28"
+        "until": "2027-01-25"
       },
       "time": "18:30",
       "endTime": "20:00",
@@ -3714,6 +3714,18 @@
       "town": "Stuart",
       "description": "Region games against James River: MaxPreps lists the girls at 7:45 PM and the boys at 9:15 PM. Schedules can change - confirm via PCHS athletics.",
       "link": "https://www.maxpreps.com/va/stuart/patrick-county-cougars/basketball/girls/schedule/"
+    },
+    {
+      "id": "ornament-workshop-2026-12-23",
+      "title": "Pop-Up Ornament & Gift Tag Workshop",
+      "category": "Arts & Culture",
+      "date": "2026-12-23",
+      "time": "10:00",
+      "endTime": "12:00",
+      "venue": "The Hatteras Pearl, 109 N Main St",
+      "town": "Stuart",
+      "description": "Make a set of four coordinating ornaments or gift tags. Class fee is $25; cash, PayPal, Venmo or check accepted. Bring a friend and a coffee.",
+      "link": "https://www.facebook.com/events/1205980138535946"
     }
   ]
 }
