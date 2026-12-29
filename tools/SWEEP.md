@@ -44,6 +44,9 @@ Not readable from here: Facebook, villaappalaccia.com, auberge.com
 
 - **Patrick County only.** Skip Spencer/Henry County, Martinsville, Floyd,
   and North Carolina events, even when a Patrick County source lists them.
+  One exception: **Mabry Mill** stays on the calendar. It's on the Blue Ridge
+  Parkway just over the Floyd County line, with a Meadows of Dan address
+  (the owner decided this in December 2026).
 - **Check the weekday.** Organizers recycle last year's text ("Sunday,
   December 14" on a 2026 event that is really Sunday, Dec 13). Trust the
   structured date, and confirm the weekday matches.
