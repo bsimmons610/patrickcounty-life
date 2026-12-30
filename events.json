@@ -884,7 +884,7 @@
         "freq": "weekly",
         "day": "Tuesday",
         "from": "2026-07-14",
-        "until": "2027-01-26"
+        "until": "2027-02-23"
       },
       "time": "09:00",
       "endTime": "11:00",
@@ -1424,7 +1424,7 @@
         "freq": "weekly",
         "day": "Monday",
         "from": "2026-07-20",
-        "until": "2027-01-25"
+        "until": "2027-02-22"
       },
       "time": "18:30",
       "endTime": "20:00",
